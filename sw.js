@@ -1,4 +1,4 @@
-const CACHE_NAME = 'avadesh-mock-v4';
+const CACHE_NAME = 'avadesh-mock-v5';
 const ASSETS = [
   './',
   './index.html',
@@ -6,7 +6,7 @@ const ASSETS = [
   './app.js',
   './manifest.json',
   './icon.svg',
-  './mocks/mock_01.js'
+  './mocks/mocks_bundle.js'
 ];
 
 self.addEventListener('install', (event) => {

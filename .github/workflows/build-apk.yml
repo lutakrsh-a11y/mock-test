@@ -19,9 +19,9 @@ jobs:
           java-version: 17
       - name: Install Capacitor & Add Android
         run: |
-          mkdir -p www
+          mkdir -p www/mocks
           cp index.html styles.css app.js manifest.json sw.js icon.svg www/
-          cp -r mocks www/
+          cp mocks/mocks_bundle.js www/mocks/
           npm install
           npx cap init "Avadesh Mock Test" "com.avadesh.mocktest" --web-dir www || true
           npx cap add android || true
