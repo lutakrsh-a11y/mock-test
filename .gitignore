@@ -1,0 +1,5 @@
+node_modules/
+android/
+www/
+scripts/__pycache__/
+*.raw.pdf

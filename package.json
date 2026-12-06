@@ -1,0 +1,17 @@
+{
+  "name": "avadesh-mock-test",
+  "version": "1.0.0",
+  "description": "Avadesh Mock Test — SSC CGL 2026 Tier 2 Official CBT Android & Web App",
+  "scripts": {
+    "serve": "python -m http.server 8765",
+    "android:init": "npx cap add android && npx cap sync android",
+    "android:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/core": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.0.0"
+  }
+}

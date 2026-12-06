@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#0b3b75" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>Avadesh Mock Test — SSC CGL 2026 Tier 2</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- ==================== DASHBOARD VIEW ==================== -->
+    <section id="view-dashboard" class="view active">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-logo">AM</div>
+          <div>
+            <h1>Avadesh Mock Test</h1>
+            <p class="subtitle" data-i18n="app_subtitle">SSC CGL 2026 • Tier 2 (Paper-I) Official CBT</p>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <button id="btn-edit-profile" class="btn btn-outline btn-sm" title="Candidate Profile">👤 <span id="nav-user-name">Candidate</span></button>
+          <button id="btn-lang-toggle" class="btn btn-lang" title="Switch Language (Hindi / English)">🌐 <span class="lang-label">English</span></button>
+          <button id="btn-install-pwa" class="btn btn-outline hidden" data-i18n="install_app">📲 Install App</button>
+          <button id="btn-theme-toggle" class="btn btn-icon" title="Theme">🌙</button>
+        </div>
+      </header>
+
+      <main class="container">
+        <!-- Resume In-Progress Mock Banner -->
+        <div id="resume-banner" class="resume-banner hidden">
+          <div>
+            <strong id="resume-mock-title">In-Progress Mock Test Found</strong>
+            <div class="small muted" id="resume-mock-meta"></div>
+          </div>
+          <div style="display:flex;gap:8px;">
+            <button id="btn-resume-mock" class="btn btn-primary btn-sm">▶ Resume Exam</button>
+            <button id="btn-discard-resume" class="btn btn-outline btn-sm">Discard</button>
+          </div>
+        </div>
+        <!-- Stats Summary -->
+        <div class="stats-grid" id="dashboard-stats">
+          <div class="stat-card">
+            <span class="stat-label" data-i18n="stat_mocks">उपलब्ध Mocks</span>
+            <strong class="stat-value" id="stat-total-mocks">0</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label" data-i18n="stat_attempts">Attempted Tests</span>
+            <strong class="stat-value" id="stat-attempts">0</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label" data-i18n="stat_best">Best Score</span>
+            <strong class="stat-value" id="stat-best-score">0 / 450</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label" data-i18n="stat_acc">Avg Accuracy</span>
+            <strong class="stat-value" id="stat-avg-accuracy">0%</strong>
+          </div>
+        </div>
+
+        <!-- Navigation Tabs -->
+        <div class="nav-tabs">
+          <button class="tab-btn active" data-tab="mocks" data-i18n="tab_mocks">📝 Mock Tests</button>
+          <button class="tab-btn" data-tab="dest" data-i18n="tab_dest">⌨️ DEST Typing (15m)</button>
+          <button class="tab-btn" data-tab="studio" data-i18n="tab_studio">✨ New Mock / Prompt Studio</button>
+          <button class="tab-btn" data-tab="revision" data-i18n="tab_revision">🧮 Formula &amp; Shortcuts</button>
+          <button class="tab-btn" data-tab="history" data-i18n="tab_history">📊 History</button>
+          <button class="tab-btn" data-tab="bookmarks" data-i18n="tab_bookmarks">🔖 Bookmarks</button>
+        </div>
+
+        <!-- Tab 1: Mock Tests -->
+        <div id="tab-mocks" class="tab-panel active">
+          <div class="panel-header">
+            <h2 data-i18n="mocks_heading">Full-Length Mock Tests (150 Q • 450 Marks)</h2>
+            <div class="import-actions">
+              <label class="btn btn-primary file-label">
+                <span data-i18n="add_mock">➕ Add Mock (PDF / JSON)</span>
+                <input type="file" id="input-import-mock" accept=".json,.pdf" multiple hidden />
+              </label>
+            </div>
+          </div>
+          <div id="import-status" class="alert hidden"></div>
+          <div id="mock-list" class="mock-grid"></div>
+        </div>
+
+        <!-- Tab 2: DEST Typing Practice -->
+        <div id="tab-dest" class="tab-panel">
+          <div class="card">
+            <div class="panel-header">
+              <div>
+                <h2 data-i18n="dest_title">DEST Typing Qualifying Module (15 Minutes)</h2>
+                <p class="muted small" data-i18n="dest_sub">SSC CGL Tier 2 मानक: 15 मिनट में लगभग 2000 Key Depressions (लगभग 27–35 WPM, उच्च शुद्धता के साथ)।</p>
+              </div>
+              <div class="timer-box">
+                <span class="timer-label">Time</span>
+                <strong id="dest-timer" class="timer-value">15:00</strong>
+              </div>
+            </div>
+            <div class="dest-passage" id="dest-passage"></div>
+            <div class="dest-meta-bar small muted">
+              <span>Target: <b>~2000 Key Depressions</b> (~350 words)</span>
+              <span>Passage Length: <b id="dest-target-len">0</b> chars</span>
+            </div>
+            <textarea id="dest-input" class="dest-textarea" rows="6" placeholder="यहाँ टाइप करना शुरू करें (टाइमर अपने आप शुरू होगा)..."></textarea>
+            <div class="dest-footer">
+              <div class="dest-stats">
+                <span>WPM: <b id="dest-wpm">0</b></span>
+                <span>Keys: <b id="dest-keys">0 / 2000</b></span>
+                <span>Error: <b id="dest-err">0%</b></span>
+                <span>Accuracy: <b id="dest-acc">100%</b></span>
+                <span>Backspaces: <b id="dest-bksp">0</b></span>
+              </div>
+              <div style="display:flex;gap:8px;align-items:center;">
+                <span id="dest-status-badge" class="badge badge-gray">Ready</span>
+                <button id="btn-dest-reset" class="btn btn-outline btn-sm" data-i18n="dest_reset">↻ New Passage / Reset</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3: New Mock / Prompt Studio -->
+        <div id="tab-studio" class="tab-panel">
+          <div class="card">
+            <h2 data-i18n="studio_title">✨ New Mock / Master Prompt Studio</h2>
+            <p class="muted small" data-i18n="studio_sub">यहाँ से SSC CGL 2026 Tier 2 के सभी नियमों वाला Master Prompt जनरेट करें। इसे Gemini, ChatGPT या किसी भी LLM में पेस्ट करके 150 प्रश्नों का नया Mock JSON प्राप्त करें और नीचे सीधे ऐप में जोड़ें।</p>
+
+            <div class="studio-controls">
+              <label>
+                <span class="small muted">Mock Number</span>
+                <input type="number" id="studio-mock-num" class="input-field" value="2" min="2" max="100" />
+              </label>
+              <label>
+                <span class="small muted">Difficulty Focus</span>
+                <select id="studio-difficulty" class="input-field">
+                  <option value="Genuine High-Level SSC CGL Tier 2 (Balanced)">Balanced Tier 2 (Recommended)</option>
+                  <option value="Hard / Challenging Mains PYQ Level">Hard / Challenging Mains Level</option>
+                  <option value="Concept + Calculation Intensive">Calculation &amp; Concept Intensive</option>
+                </select>
+              </label>
+              <label>
+                <span class="small muted">Extra Topic Focus</span>
+                <input type="text" id="studio-focus" class="input-field" value="Statistics, Probability, DI, Sitting Arrangement, Critical Thinking, Inequality" />
+              </label>
+            </div>
+
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin:12px 0;">
+              <button id="btn-gen-prompt" class="btn btn-primary">⚡ Generate 150-Q Master Prompt</button>
+              <button id="btn-copy-prompt" class="btn btn-outline">📋 Copy Prompt</button>
+              <span id="prompt-copy-msg" class="small" style="color:var(--success);align-self:center;"></span>
+            </div>
+
+            <textarea id="studio-prompt-out" class="dest-textarea" rows="8" readonly placeholder="Master Prompt यहाँ दिखाई देगा..."></textarea>
+
+            <hr style="border:none;border-top:1px solid var(--border);margin:18px 0;" />
+
+            <h3>📥 Paste LLM Generated JSON to Add Mock</h3>
+            <p class="muted small">LLM से मिला पूरा JSON यहाँ पेस्ट करें—यह तुरंत आपके App में Save हो जाएगा।</p>
+            <textarea id="studio-json-in" class="dest-textarea" rows="5" placeholder='{"id":"ssc_cgl_2026_t2_mock_02","title":"SSC CGL 2026 Tier 2 — Mock 02", ...}'></textarea>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;">
+              <button id="btn-import-pasted-json" class="btn btn-success">➕ Add Mock to App</button>
+              <button id="btn-download-sample-json" class="btn btn-outline">⬇ Download Mock 01 Template JSON</button>
+            </div>
+            <div id="studio-import-msg" class="alert hidden" style="margin-top:10px;"></div>
+          </div>
+        </div>
+
+        <!-- Tab 4: Formula & Quick Revision -->
+        <div id="tab-revision" class="tab-panel">
+          <div class="two-col">
+            <div class="card">
+              <h3>📐 Maths Tier-2 High-Yield Formulas</h3>
+              <ul class="rules-list">
+                <li><strong>Empirical Mode:</strong> Mode = 3 × Median − 2 × Mean</li>
+                <li><strong>Variance &amp; SD:</strong> σ² = Σ(xᵢ − x̄)² / N, SD = √Variance</li>
+                <li><strong>Algebra:</strong> a³+b³+c³−3abc = (a+b+c)[(a+b+c)² − 3(ab+bc+ca)]</li>
+                <li><strong>Right Triangle Altitude:</strong> BD² = AD × CD (when BD ⊥ AC)</li>
+                <li><strong>Angle Bisector Theorem:</strong> Internal + External bisectors meet at ∠BEC = ∠A / 2</li>
+                <li><strong>Cone TSA:</strong> πr(l + r), where l = √(r² + h²)</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>💻 Computer &amp; Reasoning Quick Notes</h3>
+              <ul class="rules-list">
+                <li><strong>Default Ports:</strong> HTTP (80), HTTPS (443), FTP (20/21), SMTP (25), DNS (53)</li>
+                <li><strong>MS Word:</strong> Ctrl+E (Center), Ctrl+J (Justify), Ctrl+K (Hyperlink), Ctrl+H (Replace)</li>
+                <li><strong>MS Excel:</strong> <code>=COUNT()</code> counts numbers only; <code>=COUNTA()</code> counts non-empty cells; <code>$A$1</code> = Absolute Ref</li>
+                <li><strong>MS PowerPoint:</strong> F5 (Start from Slide 1), Shift+F5 (Start from Current Slide)</li>
+                <li><strong>Syllogism ("Only a few A are B"):</strong> Means Some A are B AND Some A are NOT B</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3: History -->
+        <div id="tab-history" class="tab-panel">
+          <div class="panel-header">
+            <h2 data-i18n="history_heading">पिछले Mock Attempts का विवरण</h2>
+            <button id="btn-clear-history" class="btn btn-danger-outline btn-sm" data-i18n="clear_history">Clear History</button>
+          </div>
+          <div id="history-list" class="history-list"></div>
+        </div>
+
+        <!-- Tab 4: Bookmarks -->
+        <div id="tab-bookmarks" class="tab-panel">
+          <div class="panel-header">
+            <h2 data-i18n="bookmarks_heading">Saved / Bookmarked Questions</h2>
+          </div>
+          <div id="bookmark-list" class="solution-list"></div>
+        </div>
+      </main>
+    </section>
+
+    <!-- ==================== INSTRUCTIONS VIEW ==================== -->
+    <section id="view-instructions" class="view">
+      <header class="topbar">
+        <div class="brand">
+          <button id="btn-back-dashboard" class="btn btn-outline btn-sm" data-i18n="back">← वापस</button>
+          <h1 id="inst-mock-title">Mock Test Instructions</h1>
+        </div>
+        <div class="topbar-actions">
+          <button class="btn btn-lang js-lang-toggle" title="Switch Language">🌐 <span class="lang-label">English</span></button>
+        </div>
+      </header>
+      <main class="container narrow">
+        <div class="card">
+          <h2 data-i18n="inst_heading">सामान्य निर्देश (SSC CGL 2026 Tier 2 – Paper-I)</h2>
+          <p class="muted" data-i18n="inst_sub">कृपया परीक्षा शुरू करने से पहले निम्नलिखित पैटर्न और नियमों को ध्यान से पढ़ें:</p>
+
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th data-i18n="th_section">Section / Subject</th>
+                  <th data-i18n="th_questions">Questions</th>
+                  <th data-i18n="th_marks">Marks</th>
+                  <th data-i18n="th_time">Time</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>1. Mathematical Abilities</td><td>30</td><td>90</td><td>30 min</td></tr>
+                <tr><td>2. Reasoning &amp; General Intelligence</td><td>30</td><td>90</td><td>30 min</td></tr>
+                <tr><td>3. English Language &amp; Comprehension</td><td>45</td><td>135</td><td>40 min</td></tr>
+                <tr><td>4. General Awareness</td><td>25</td><td>75</td><td>20 min</td></tr>
+                <tr><td>5. Computer Knowledge</td><td>20</td><td>60</td><td>15 min</td></tr>
+                <tr class="total-row"><td><strong>Total (Paper-I)</strong></td><td><strong>150</strong></td><td><strong>450</strong></td><td><strong>135 min</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <ul class="rules-list" id="inst-rules-list">
+            <li data-i18n="rule_1">प्रत्येक सही उत्तर के लिए <strong>+3 अंक</strong> मिलेंगे और प्रत्येक गलत उत्तर के लिए <strong>-1 अंक</strong> काटा जाएगा।</li>
+            <li data-i18n="rule_2">अनुत्तरित (Unattempted) प्रश्नों के लिए कोई अंक नहीं कटेगा (0 अंक)।</li>
+            <li data-i18n="rule_3">परीक्षा के दौरान Answer Key नहीं दिखेगी। Submit करने के बाद पूरा Score, Accuracy, Topic Analysis और Solutions मिलेंगे।</li>
+            <li data-i18n="rule_4"><strong>Real Exam Mode:</strong> प्रत्येक Section का अलग Timer चलेगा; समय समाप्त होने पर अगला Section अपने आप खुल जाएगा।</li>
+          </ul>
+
+          <div class="mode-selector">
+            <label class="radio-pill">
+              <input type="radio" name="exam-mode" value="strict" checked />
+              <span data-i18n="mode_strict">🔒 Real Exam Mode (Strict Sectional Timer)</span>
+            </label>
+            <label class="radio-pill">
+              <input type="radio" name="exam-mode" value="practice" />
+              <span data-i18n="mode_practice">🔓 Practice Mode (Free Section Switching)</span>
+            </label>
+          </div>
+
+          <label class="checkbox-agree">
+            <input type="checkbox" id="chk-agree" />
+            <span data-i18n="agree_text">मैंने सभी निर्देश पढ़ लिए हैं और मैं परीक्षा शुरू करने के लिए तैयार हूँ।</span>
+          </label>
+
+          <div class="inst-footer">
+            <button id="btn-start-exam" class="btn btn-primary btn-lg" disabled data-i18n="start_btn">परीक्षा शुरू करें (Start Mock Test)</button>
+          </div>
+        </div>
+      </main>
+    </section>
+
+    <!-- ==================== OFFICIAL CBT EXAM VIEW (TCS iON Style) ==================== -->
+    <section id="view-exam" class="view exam-layout">
+      <header class="exam-topbar official-bar">
+        <div class="exam-title-wrap">
+          <span class="official-tag">SSC CGL 2026</span>
+          <strong id="exam-mock-name">SSC CGL Tier 2 Mock</strong>
+          <span class="badge badge-light" id="exam-mode-badge">Real Exam Mode</span>
+        </div>
+        <div class="exam-timer-wrap">
+          <button class="btn btn-lang-official js-lang-toggle" title="Switch Language">🌐 <span class="lang-label">English</span></button>
+          <div class="timer-box official-timer">
+            <span class="timer-label" data-i18n="time_left">Time Left:</span>
+            <strong id="section-timer" class="timer-value">30:00</strong>
+          </div>
+          <button id="btn-toggle-palette" class="btn btn-outline-light btn-sm mobile-only">☰ Palette</button>
+        </div>
+      </header>
+
+      <!-- Section Tabs -->
+      <div class="section-bar official-sec-bar" id="exam-section-tabs"></div>
+
+      <div class="exam-body">
+        <!-- Question Area -->
+        <div class="question-pane">
+          <div class="q-header official-q-header">
+            <div class="q-header-left">
+              <span class="q-number" id="q-number-label">Question No. 1</span>
+              <span class="badge badge-gray" id="q-topic-label">Topic</span>
+            </div>
+            <div class="q-meta">
+              <span class="q-time-pill" title="Time spent on this question">⏱️ <b id="q-spent-timer">00:00</b></span>
+              <span class="marks-pill"><span class="marks-pos">+3</span> / <span class="marks-neg">-1</span></span>
+              <button id="btn-bookmark-q" class="btn btn-icon-sm" title="Bookmark">🔖</button>
+            </div>
+          </div>
+
+          <div class="q-scroll-area">
+            <div class="q-content" id="q-text-container"></div>
+            <div class="q-options" id="q-options-container"></div>
+          </div>
+
+          <div class="q-footer official-q-footer">
+            <div class="q-footer-left">
+              <button id="btn-mark-review" class="btn btn-purple-outline" data-i18n="mark_review">Mark for Review &amp; Next</button>
+              <button id="btn-clear-resp" class="btn btn-outline" data-i18n="clear_resp">Clear Response</button>
+            </div>
+            <div class="q-footer-right">
+              <button id="btn-prev-q" class="btn btn-outline" data-i18n="prev_q">← Previous</button>
+              <button id="btn-save-next" class="btn btn-success" data-i18n="save_next">Save &amp; Next →</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Question Palette Sidebar -->
+        <aside class="palette-pane" id="palette-pane">
+          <div class="palette-user">
+            <div class="avatar" id="palette-user-avatar">A</div>
+            <div>
+              <strong id="palette-user-name">Avadesh</strong>
+              <small id="palette-user-roll">Roll No: 2201048921 • SSC CGL 2026</small>
+            </div>
+            <button id="btn-close-palette" class="btn btn-icon-sm mobile-only">✕</button>
+          </div>
+
+          <div class="palette-legend">
+            <div><span class="dot dot-answered"></span> <span data-i18n="leg_ans">Answered</span> (<b id="cnt-answered">0</b>)</div>
+            <div><span class="dot dot-not-answered"></span> <span data-i18n="leg_not_ans">Not Answered</span> (<b id="cnt-not-answered">0</b>)</div>
+            <div><span class="dot dot-not-visited"></span> <span data-i18n="leg_not_vis">Not Visited</span> (<b id="cnt-not-visited">0</b>)</div>
+            <div><span class="dot dot-marked"></span> <span data-i18n="leg_marked">Marked</span> (<b id="cnt-marked">0</b>)</div>
+            <div class="legend-full"><span class="dot dot-ans-marked"></span> <span data-i18n="leg_ans_marked">Ans &amp; Marked for Review</span> (<b id="cnt-ans-marked">0</b>)</div>
+          </div>
+
+          <div class="palette-title" id="palette-section-title">Choose a Question</div>
+          <div class="palette-grid" id="palette-grid"></div>
+
+          <div class="palette-actions">
+            <button id="btn-submit-section" class="btn btn-outline btn-block" data-i18n="next_sec">Next Section →</button>
+            <button id="btn-finish-exam" class="btn btn-primary btn-block" style="margin-top:8px;" data-i18n="submit_test">Submit Exam</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== CANDIDATE ONBOARDING MODAL ==================== -->
+    <div id="onboarding-modal" class="modal-backdrop hidden">
+      <div class="modal-card">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;">
+          <div class="brand-logo">AM</div>
+          <div>
+            <h2 style="margin:0;">SSC CGL 2026 — Candidate Registration</h2>
+            <p class="muted small">वास्तविक परीक्षा जैसे अनुभव के लिए अपना विवरण भरें (यह केवल आपके डिवाइस में सेव रहेगा)</p>
+          </div>
+        </div>
+        <div class="studio-controls" style="grid-template-columns:1fr 1fr;margin-top:12px;">
+          <label>
+            <span class="small muted">आपका नाम (Full Name) *</span>
+            <input type="text" id="ob-name" class="input-field" placeholder="e.g. Avadesh Kumar" />
+          </label>
+          <label>
+            <span class="small muted">उम्र (Age) *</span>
+            <input type="number" id="ob-age" class="input-field" placeholder="e.g. 23" min="17" max="45" />
+          </label>
+          <label>
+            <span class="small muted">तैयारी का स्तर (Preparation Level)</span>
+            <select id="ob-prep" class="input-field">
+              <option value="Beginner (0–3 Months)">Beginner (0–3 Months)</option>
+              <option value="Intermediate (3–9 Months)" selected>Intermediate (3–9 Months)</option>
+              <option value="Mains-Ready (9+ Months)">Mains-Ready (9+ Months)</option>
+              <option value="Repeater / Rank Booster">Repeater / Rank Booster</option>
+            </select>
+          </label>
+          <label>
+            <span class="small muted">Target Exam Date</span>
+            <input type="date" id="ob-date" class="input-field" value="2026-12-20" />
+          </label>
+        </div>
+        <div class="modal-actions">
+          <button id="btn-save-profile" class="btn btn-primary btn-block">Save Profile &amp; Enter Exam Portal →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== SUBMIT SUMMARY MODAL ==================== -->
+    <div id="submit-modal" class="modal-backdrop hidden">
+      <div class="modal-card">
+        <h2 data-i18n="modal_title">Exam Summary — Submit Confirmation</h2>
+        <p class="muted small" data-i18n="modal_sub">अंतिम रूप से Submit करने से पहले प्रत्येक Section की स्थिति जांच लें:</p>
+        <div class="table-wrap">
+          <table class="data-table" id="submit-summary-table"></table>
+        </div>
+        <div class="modal-actions">
+          <button id="btn-cancel-submit" class="btn btn-outline" data-i18n="modal_cancel">वापस परीक्षा में जाएँ</button>
+          <button id="btn-confirm-submit" class="btn btn-danger" data-i18n="modal_confirm">Yes, Submit Final Test</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== RESULT & ANALYSIS VIEW ==================== -->
+    <section id="view-result" class="view">
+      <header class="topbar">
+        <div class="brand">
+          <button id="btn-result-home" class="btn btn-outline btn-sm" data-i18n="dashboard_btn">← Dashboard</button>
+          <h1 id="result-mock-title">Mock Test Analysis</h1>
+        </div>
+        <div class="topbar-actions">
+          <button class="btn btn-lang js-lang-toggle">🌐 <span class="lang-label">English</span></button>
+          <button id="btn-print-report" class="btn btn-primary btn-sm" data-i18n="print_report">🖨️ Print / Save PDF</button>
+        </div>
+      </header>
+
+      <main class="container">
+        <div class="score-banner" id="result-summary-cards"></div>
+
+        <div class="card">
+          <h3 data-i18n="sec_perf">📊 Subject-wise Performance</h3>
+          <div class="table-wrap">
+            <table class="data-table" id="result-subject-table"></table>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <div class="card">
+            <h3 data-i18n="topic_perf">🎯 Topic-wise Analysis &amp; Weak Areas</h3>
+            <p class="muted small" data-i18n="topic_hint">जिन Topics में Accuracy 60% से कम है, उन्हें अगले Mock से पहले revise करें।</p>
+            <div id="result-topic-analysis" class="topic-bars"></div>
+          </div>
+          <div class="card">
+            <h3 data-i18n="diff_perf">⚡ Difficulty &amp; Time Performance</h3>
+            <div id="result-difficulty-analysis" class="topic-bars"></div>
+            <div id="result-time-analysis" class="recommend-box" style="background:var(--primary-soft);border-color:var(--primary);"></div>
+            <div id="result-recommendations" class="recommend-box"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="panel-header">
+            <h3 data-i18n="sol_heading">📖 Detailed Solutions &amp; Review</h3>
+            <div class="filter-pills" id="solution-filters">
+              <button class="pill active" data-filter="all">All</button>
+              <button class="pill" data-filter="wrong">Wrong</button>
+              <button class="pill" data-filter="correct">Correct</button>
+              <button class="pill" data-filter="unattempted">Unattempted</button>
+              <button class="pill" data-filter="bookmarked">Bookmarked</button>
+            </div>
+          </div>
+          <div class="section-filter-bar" id="solution-section-filters"></div>
+          <div id="result-solutions-list" class="solution-list"></div>
+        </div>
+      </main>
+    </section>
+  </div>
+
+  <!-- Pre-loaded Mock Data -->
+  <script src="./mocks/mock_01.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

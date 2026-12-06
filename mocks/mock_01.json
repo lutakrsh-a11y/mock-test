@@ -1,0 +1,2982 @@
+{
+  "id": "ssc_cgl_2026_t2_mock_01",
+  "title": "SSC CGL 2026 Tier 2 — Full Mock Test 01",
+  "description": "150 Questions • 450 Marks • 135 Min | Genuine Tier 2 PYQ-Oriented Paper (Hindi + English)",
+  "sections": [
+    {
+      "id": "maths",
+      "name": "Mathematical Abilities",
+      "timeMin": 30,
+      "questions": [
+        {
+          "id": "m1",
+          "topic": "Number System",
+          "difficulty": "Moderate",
+          "question": "यदि 9-अंकीय संख्या 72x8431y4, 36 से पूर्णतः विभाज्य है, तो y के अधिकतम संभव मान के लिए (2x - y) का मान क्या होगा?",
+          "options": [
+            "6",
+            "10",
+            "12",
+            "8"
+          ],
+          "answer": 3,
+          "explanation": "36 = 4 × 9. संख्या 4 से विभाज्य होने के लिए अंतिम दो अंक y4, 4 से विभाज्य होने चाहिए। अतः y के संभव मान 0, 2, 4, 6, 8 हैं। अधिकतम मान y = 8 है। अंकों का योग = 7+2+x+8+4+3+1+8+4 = 37 + x। 9 से विभाज्यता के लिए x = 8 (योग = 45)। अतः 2x - y = 2(8) - 8 = 8।",
+          "question_en": "If the 9-digit number 72x8431y4 is completely divisible by 36, what is the value of (2x - y) for the maximum possible value of y?",
+          "options_en": [
+            "6",
+            "10",
+            "12",
+            "8"
+          ],
+          "explanation_en": "36 = 4 × 9. For divisibility by 4, y4 must be divisible by 4, so max y = 8. Digit sum = 37 + x; for divisibility by 9, x = 8 (sum = 45). Thus 2x - y = 16 - 8 = 8."
+        },
+        {
+          "id": "m2",
+          "topic": "Number System",
+          "difficulty": "Difficult",
+          "question": "जब (7^81 + 7^82 + 7^83) को 399 से विभाजित किया जाता है, तो शेषफल क्या प्राप्त होगा?",
+          "options": [
+            "14",
+            "0",
+            "7",
+            "1"
+          ],
+          "answer": 1,
+          "explanation": "7^81(1 + 7 + 49) = 7^81 × 57। चूँकि 399 = 7 × 57, इसलिए 7^81 × 57 संख्या 399 से पूर्णतः विभाज्य है। अतः शेषफल = 0।",
+          "question_en": "What will be the remainder when (7^81 + 7^82 + 7^83) is divided by 399?",
+          "options_en": [
+            "14",
+            "0",
+            "7",
+            "1"
+          ],
+          "explanation_en": "7^81(1 + 7 + 49) = 7^81 × 57. Since 399 = 7 × 57, it is completely divisible by 399. Remainder = 0."
+        },
+        {
+          "id": "m3",
+          "topic": "Number System",
+          "difficulty": "Moderate",
+          "question": "दो संख्याओं का HCF 18 है और उनका योग 288 है। ऐसी संख्याओं के कितने संभावित युग्म (pairs) बन सकते हैं?",
+          "options": [
+            "5",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 3,
+          "explanation": "माना संख्याएँ 18a और 18b हैं जहाँ HCF(a, b) = 1। 18(a + b) = 288 ⇒ a + b = 16। सह-अभाज्य (coprime) युग्म: (1, 15), (3, 13), (5, 11), (7, 9)। कुल 4 युग्म।",
+          "question_en": "The HCF of two numbers is 18 and their sum is 288. How many such pairs of numbers are possible?",
+          "options_en": [
+            "5",
+            "2",
+            "3",
+            "4"
+          ],
+          "explanation_en": "Let numbers be 18a and 18b with HCF(a,b)=1. a + b = 16. Coprime pairs: (1,15), (3,13), (5,11), (7,9). Total 4 pairs."
+        },
+        {
+          "id": "m4",
+          "topic": "Percentage",
+          "difficulty": "Moderate",
+          "question": "एक व्यक्ति अपनी आय का 75% खर्च करता है। यदि उसकी आय में 20% की वृद्धि होती है और उसके व्यय में 10% की वृद्धि होती है, तो उसकी बचत में कितने प्रतिशत की वृद्धि होगी?",
+          "options": [
+            "45%",
+            "50%",
+            "40%",
+            "35%"
+          ],
+          "answer": 1,
+          "explanation": "माना आय = 100, व्यय = 75, बचत = 25। नई आय = 120, नया व्यय = 75 × 1.1 = 82.5। नई बचत = 120 - 82.5 = 37.5। वृद्धि = (12.5 / 25) × 100 = 50%।",
+          "question_en": "A person spends 75% of his income. If his income increases by 20% and his expenditure increases by 10%, by what percentage will his savings increase?",
+          "options_en": [
+            "45%",
+            "50%",
+            "40%",
+            "35%"
+          ],
+          "explanation_en": "Let Income = 100, Exp = 75, Savings = 25. New Income = 120, New Exp = 82.5, New Savings = 37.5. Increase = (12.5/25)×100 = 50%."
+        },
+        {
+          "id": "m5",
+          "topic": "Profit & Loss",
+          "difficulty": "Difficult",
+          "question": "एक दुकानदार किसी वस्तु पर क्रय मूल्य से 40% अधिक मूल्य अंकित करता है और दो क्रमिक छूट 15% तथा 10% देता है। यदि उसे ₹213 का लाभ होता है, तो वस्तु का अंकित मूल्य क्या है?",
+          "options": [
+            "₹4,200",
+            "₹4,000",
+            "₹3,800",
+            "₹3,500"
+          ],
+          "answer": 0,
+          "explanation": "माना CP = 100। MP = 140। SP = 140 × 0.85 × 0.90 = 107.1। लाभ = 7.1 इकाई = ₹213 ⇒ 1 इकाई = ₹30। अतः CP = ₹3,000 और MP = 140 × 30 = ₹4,200।",
+          "question_en": "A shopkeeper marks an article 40% above its cost price and gives two successive discounts of 15% and 10%. If he makes a profit of ₹213, what is the marked price of the article?",
+          "options_en": [
+            "₹4,200",
+            "₹4,000",
+            "₹3,800",
+            "₹3,500"
+          ],
+          "explanation_en": "Let CP = 100, MP = 140. SP = 140 × 0.85 × 0.90 = 107.1. Profit = 7.1 units = ₹213 ⇒ 1 unit = ₹30. MP = 140 × 30 = ₹4,200."
+        },
+        {
+          "id": "m6",
+          "topic": "CI & SI",
+          "difficulty": "Difficult",
+          "question": "₹12,000 की धनराशि पर 10% वार्षिक दर से 2 वर्ष 6 माह का चक्रवृद्धि ब्याज (वार्षिक संयोजित) और साधारण ब्याज का अंतर कितना होगा?",
+          "options": [
+            "₹180",
+            "₹252",
+            "₹216",
+            "₹246"
+          ],
+          "answer": 3,
+          "explanation": "2.5 वर्ष का SI = 12000 × 10% × 2.5 = ₹3,000। CI के लिए: 2 वर्ष बाद राशि = 12000 × 1.1 × 1.1 = 14,520। अगले 6 माह (5%) पर राशि = 14520 × 1.05 = ₹15,246। CI = 15246 - 12000 = ₹3,246। अंतर = 3246 - 3000 = ₹246।",
+          "question_en": "What will be the difference between compound interest (compounded annually) and simple interest on ₹12,000 at 10% per annum for 2 years 6 months?",
+          "options_en": [
+            "₹180",
+            "₹252",
+            "₹216",
+            "₹246"
+          ],
+          "explanation_en": "2.5 yr SI = ₹3,000. Amount after 2.5 yr CI = 12000 × 1.1 × 1.1 × 1.05 = ₹15,246 ⇒ CI = ₹3,246. Difference = ₹246."
+        },
+        {
+          "id": "m7",
+          "topic": "Ratio & Mixture",
+          "difficulty": "Moderate",
+          "question": "एक बर्तन में दूध और पानी का अनुपात 5 : 3 है। यदि इसमें से 16 लीटर मिश्रण निकालकर उतना ही पानी मिला दिया जाए, तो नया अनुपात 3 : 5 हो जाता है। बर्तन में मिश्रण की प्रारंभिक मात्रा (लीटर में) कितनी थी?",
+          "options": [
+            "40 लीटर",
+            "56 लीटर",
+            "32 लीटर",
+            "48 लीटर"
+          ],
+          "answer": 0,
+          "explanation": "माना प्रारंभिक मिश्रण 8x है। 16 लीटर निकालने पर बचा मिश्रण = 8x - 16, जिसमें दूध = (5/8)(8x - 16) = 5x - 10। नया दूध : कुल = 3 : 8 ⇒ (5x - 10) / 8x = 3 / 8 ⇒ 5x - 10 = 3x ⇒ 2x = 10 ⇒ x = 5। कुल मात्रा = 8 × 5 = 40 लीटर।",
+          "question_en": "A vessel contains milk and water in the ratio 5 : 3. If 16 litres of mixture is drawn off and replaced with water, the new ratio becomes 3 : 5. What was the initial quantity of mixture (in litres)?",
+          "options_en": [
+            "40 litres",
+            "56 litres",
+            "32 litres",
+            "48 litres"
+          ],
+          "explanation_en": "Milk remaining = 5x - 10. (5x - 10)/8x = 3/8 ⇒ 2x = 10 ⇒ x = 5. Initial mixture = 8 × 5 = 40 litres."
+        },
+        {
+          "id": "m8",
+          "topic": "Time & Work",
+          "difficulty": "Moderate",
+          "question": "A और B मिलकर एक कार्य को 12 दिनों में, B और C मिलकर 15 दिनों में तथा C और A मिलकर 20 दिनों में पूरा कर सकते हैं। यदि वे तीनों 4 दिनों तक एक साथ कार्य करें और फिर A व C कार्य छोड़ दें, तो शेष कार्य B अकेले कितने दिनों में पूरा करेगा?",
+          "options": [
+            "12 दिन",
+            "15 दिन",
+            "10 दिन",
+            "8 दिन"
+          ],
+          "answer": 0,
+          "explanation": "कुल कार्य = LCM(12, 15, 20) = 60। A+B = 5, B+C = 4, C+A = 3 ⇒ A+B+C = 6। अतः B = 6 - 3 = 3 इकाई/दिन। 4 दिन में तीनों द्वारा कार्य = 4 × 6 = 24। शेष कार्य = 60 - 24 = 36। B द्वारा लिया समय = 36 / 3 = 12 दिन।",
+          "question_en": "A and B together can complete a work in 12 days, B and C in 15 days, and C and A in 20 days. If all three work together for 4 days and then A and C leave, in how many days will B alone complete the remaining work?",
+          "options_en": [
+            "12 days",
+            "15 days",
+            "10 days",
+            "8 days"
+          ],
+          "explanation_en": "Total work = 60. A+B+C = 6 units/day; B = 3 units/day. Work in 4 days = 24. Remaining = 36. B takes 36/3 = 12 days."
+        },
+        {
+          "id": "m9",
+          "topic": "Time Speed Distance",
+          "difficulty": "Difficult",
+          "question": "एक नाव धारा के प्रतिकूल 24 किमी और धारा के अनुकूल 36 किमी की दूरी 6 घंटे में तय करती है, जबकि धारा के प्रतिकूल 36 किमी और धारा के अनुकूल 24 किमी की दूरी 6.5 घंटे में तय करती है। धारा की चाल (किमी/घंटा में) क्या है?",
+          "options": [
+            "3 किमी/घंटा",
+            "2 किमी/घंटा",
+            "2.5 किमी/घंटा",
+            "1.5 किमी/घंटा"
+          ],
+          "answer": 1,
+          "explanation": "24/u + 36/d = 6 तथा 36/u + 24/d = 6.5। जोड़ने पर: 60(1/u + 1/d) = 12.5 ⇒ 1/u + 1/d = 5/24। घटाने पर: 12(1/u - 1/d) = 0.5 ⇒ 1/u - 1/d = 1/24। अतः u = 8, d = 12। धारा की चाल = (12 - 8)/2 = 2 किमी/घंटा।",
+          "question_en": "A boat covers 24 km upstream and 36 km downstream in 6 hours, while it covers 36 km upstream and 24 km downstream in 6.5 hours. What is the speed of the stream (in km/h)?",
+          "options_en": [
+            "3 km/h",
+            "2 km/h",
+            "2.5 km/h",
+            "1.5 km/h"
+          ],
+          "explanation_en": "Solving 24/u + 36/d = 6 and 36/u + 24/d = 6.5 gives u = 8 km/h and d = 12 km/h. Stream speed = (12 - 8)/2 = 2 km/h."
+        },
+        {
+          "id": "m10",
+          "topic": "Average",
+          "difficulty": "Moderate",
+          "question": "15 संख्याओं का औसत 42 है। पहली 8 संख्याओं का औसत 39 है और अंतिम 8 संख्याओं का औसत 46 है। यदि 8वीं संख्या को हटा दिया जाए, तो शेष 14 संख्याओं का औसत क्या होगा?",
+          "options": [
+            "41.43",
+            "42.2",
+            "40.5",
+            "39.8"
+          ],
+          "answer": 0,
+          "explanation": "15 संख्याओं का योग = 630। पहली 8 + अंतिम 8 का योग = 312 + 368 = 680। 8वीं संख्या = 680 - 630 = 50। शेष 14 संख्याओं का योग = 580। औसत = 580 / 14 = 41.43।",
+          "question_en": "The average of 15 numbers is 42. The average of the first 8 numbers is 39 and that of the last 8 numbers is 46. If the 8th number is removed, what is the average of the remaining 14 numbers?",
+          "options_en": [
+            "41.43",
+            "42.2",
+            "40.5",
+            "39.8"
+          ],
+          "explanation_en": "Sum of 15 = 630. 8th number = (8×39 + 8×46) - 630 = 50. Remaining sum = 580. Average = 580/14 = 41.43."
+        },
+        {
+          "id": "m11",
+          "topic": "Algebra",
+          "difficulty": "Moderate",
+          "question": "यदि x + 1/x = 5 (जहाँ x > 1) है, तो (x^4 - 1/x^4) का मान क्या होगा?",
+          "options": [
+            "115√21",
+            "105√21",
+            "110√21",
+            "125√21"
+          ],
+          "answer": 0,
+          "explanation": "x - 1/x = √(5² - 4) = √21। x² - 1/x² = 5√21। x² + 1/x² = 23। अतः x^4 - 1/x^4 = 23 × 5√21 = 115√21।",
+          "question_en": "If x + 1/x = 5 (where x > 1), what is the value of (x^4 - 1/x^4)?",
+          "options_en": [
+            "115√21",
+            "105√21",
+            "110√21",
+            "125√21"
+          ],
+          "explanation_en": "x - 1/x = √21, x² + 1/x² = 23. Thus x^4 - 1/x^4 = 23 × 5√21 = 115√21."
+        },
+        {
+          "id": "m12",
+          "topic": "Algebra",
+          "difficulty": "Difficult",
+          "question": "यदि a + b + c = 11 और ab + bc + ca = 28 है, तो a³ + b³ + c³ - 3abc का मान ज्ञात कीजिए।",
+          "options": [
+            "407",
+            "418",
+            "385",
+            "396"
+          ],
+          "answer": 0,
+          "explanation": "a³ + b³ + c³ - 3abc = (a + b + c)[(a + b + c)² - 3(ab + bc + ca)] = 11 × [121 - 84] = 11 × 37 = 407।",
+          "question_en": "If a + b + c = 11 and ab + bc + ca = 28, find the value of a³ + b³ + c³ - 3abc.",
+          "options_en": [
+            "407",
+            "418",
+            "385",
+            "396"
+          ],
+          "explanation_en": "a³+b³+c³-3abc = 11 × (121 - 3×28) = 11 × 37 = 407."
+        },
+        {
+          "id": "m13",
+          "topic": "Algebra",
+          "difficulty": "Moderate",
+          "question": "यदि 4x² + y² + 9z² + 14 = 4x + 6y + 12z है, तो (2x + y + 3z) का मान क्या है?",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "answer": 1,
+          "explanation": "(2x - 1)² + (y - 3)² + (3z - 2)² = 0 ⇒ 2x = 1, y = 3, 3z = 2 ⇒ 2x + y + 3z = 6।",
+          "question_en": "If 4x² + y² + 9z² + 14 = 4x + 6y + 12z, what is the value of (2x + y + 3z)?",
+          "options_en": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "explanation_en": "(2x - 1)² + (y - 3)² + (3z - 2)² = 0 ⇒ 2x = 1, y = 3, 3z = 2 ⇒ Sum = 6."
+        },
+        {
+          "id": "m14",
+          "topic": "Geometry",
+          "difficulty": "Moderate",
+          "question": "ΔABC में, ∠B = 90° है और BD, कर्ण AC पर लंब है। यदि AD = 9 सेमी और CD = 16 सेमी है, तो BD की लंबाई क्या होगी?",
+          "options": [
+            "15 सेमी",
+            "10 सेमी",
+            "12 सेमी",
+            "14 सेमी"
+          ],
+          "answer": 2,
+          "explanation": "BD² = AD × CD = 9 × 16 = 144 ⇒ BD = 12 सेमी।",
+          "question_en": "In ΔABC, ∠B = 90° and BD is perpendicular to hypotenuse AC. If AD = 9 cm and CD = 16 cm, what is the length of BD?",
+          "options_en": [
+            "15 cm",
+            "10 cm",
+            "12 cm",
+            "14 cm"
+          ],
+          "explanation_en": "BD² = AD × CD = 9 × 16 = 144 ⇒ BD = 12 cm."
+        },
+        {
+          "id": "m15",
+          "topic": "Geometry",
+          "difficulty": "Difficult",
+          "question": "एक वृत्त के बाहर बिंदु P से दो स्पर्श रेखाएँ PA और PB खींची गई हैं। यदि वृत्त का केंद्र O है और ∠APB = 50° है, तो ∠OAB का मान क्या होगा?",
+          "options": [
+            "25°",
+            "50°",
+            "40°",
+            "30°"
+          ],
+          "answer": 0,
+          "explanation": "∠AOB = 180° - 50° = 130°। चूँकि OA = OB, ∠OAB = (180° - 130°)/2 = 25°।",
+          "question_en": "Two tangents PA and PB are drawn from an external point P to a circle with centre O. If ∠APB = 50°, what is the value of ∠OAB?",
+          "options_en": [
+            "25°",
+            "50°",
+            "40°",
+            "30°"
+          ],
+          "explanation_en": "∠AOB = 180° - 50° = 130°. Since OA = OB, ∠OAB = (180° - 130°)/2 = 25°."
+        },
+        {
+          "id": "m16",
+          "topic": "Geometry",
+          "difficulty": "Moderate",
+          "question": "एक वृत्त की दो जीवाएँ AB और CD वृत्त के बाहर बिंदु P पर प्रतिच्छेद करती हैं। यदि AB = 7 सेमी, BP = 5 सेमी और DP = 6 सेमी है, तो CD की लंबाई कितनी है?",
+          "options": [
+            "5 सेमी",
+            "6 सेमी",
+            "3.5 सेमी",
+            "4 सेमी"
+          ],
+          "answer": 3,
+          "explanation": "PA × PB = PC × PD ⇒ 12 × 5 = (CD + 6) × 6 ⇒ CD + 6 = 10 ⇒ CD = 4 सेमी।",
+          "question_en": "Two chords AB and CD of a circle intersect outside the circle at point P. If AB = 7 cm, BP = 5 cm, and DP = 6 cm, what is the length of CD?",
+          "options_en": [
+            "5 cm",
+            "6 cm",
+            "3.5 cm",
+            "4 cm"
+          ],
+          "explanation_en": "PA × PB = PC × PD ⇒ 12 × 5 = (CD + 6) × 6 ⇒ CD = 4 cm."
+        },
+        {
+          "id": "m17",
+          "topic": "Geometry",
+          "difficulty": "Difficult",
+          "question": "ΔABC की भुजा BC को बिंदु D तक बढ़ाया जाता है। यदि ∠ABC और ∠ACD के समद्विभाजक बिंदु E पर मिलते हैं और ∠BAC = 68° है, तो ∠BEC का मान क्या होगा?",
+          "options": [
+            "56°",
+            "34°",
+            "68°",
+            "44°"
+          ],
+          "answer": 1,
+          "explanation": "∠BEC = ∠BAC / 2 = 68° / 2 = 34°।",
+          "question_en": "Side BC of ΔABC is produced to D. If the bisectors of ∠ABC and ∠ACD meet at E and ∠BAC = 68°, what is the measure of ∠BEC?",
+          "options_en": [
+            "56°",
+            "34°",
+            "68°",
+            "44°"
+          ],
+          "explanation_en": "By theorem, ∠BEC = ∠BAC / 2 = 68° / 2 = 34°."
+        },
+        {
+          "id": "m18",
+          "topic": "Mensuration",
+          "difficulty": "Moderate",
+          "question": "एक ठोस धातु के गोले की त्रिज्या 6 सेमी है। इसे पिघलाकर 0.2 सेमी त्रिज्या और 12 सेमी ऊँचाई के कितने छोटे बेलन बनाए जा सकते हैं?",
+          "options": [
+            "600",
+            "450",
+            "750",
+            "500"
+          ],
+          "answer": 0,
+          "explanation": "गोले का आयतन = (4/3)π(6)³ = 288π। एक बेलन का आयतन = π(0.2)²(12) = 0.48π। संख्या = 288 / 0.48 = 600।",
+          "question_en": "A solid metallic sphere of radius 6 cm is melted to form small cylinders of radius 0.2 cm and height 12 cm. How many such cylinders can be formed?",
+          "options_en": [
+            "600",
+            "450",
+            "750",
+            "500"
+          ],
+          "explanation_en": "Volume of sphere = 288π; Volume of one cylinder = 0.48π. Count = 288 / 0.48 = 600."
+        },
+        {
+          "id": "m19",
+          "topic": "Mensuration",
+          "difficulty": "Difficult",
+          "question": "एक लंब वृत्तीय शंकु के आधार की त्रिज्या 7 सेमी और ऊँचाई 24 सेमी है। इसका कुल पृष्ठीय क्षेत्रफल (सेमी² में) क्या होगा? (π = 22/7 लें)",
+          "options": [
+            "748",
+            "704",
+            "682",
+            "550"
+          ],
+          "answer": 1,
+          "explanation": "l = √(7² + 24²) = 25 सेमी। TSA = πr(l + r) = (22/7) × 7 × 32 = 704 सेमी²।",
+          "question_en": "The base radius and height of a right circular cone are 7 cm and 24 cm respectively. What is its total surface area (in cm²)? (Take π = 22/7)",
+          "options_en": [
+            "748",
+            "704",
+            "682",
+            "550"
+          ],
+          "explanation_en": "Slant height l = 25 cm. TSA = πr(l + r) = (22/7) × 7 × 32 = 704 cm²."
+        },
+        {
+          "id": "m20",
+          "topic": "Mensuration",
+          "difficulty": "Moderate",
+          "question": "एक समचतुर्भुज (Rhombus) के विकर्ण 16 सेमी और 30 सेमी हैं। इसका परिमाप (सेमी में) क्या होगा?",
+          "options": [
+            "64 सेमी",
+            "72 सेमी",
+            "68 सेमी",
+            "60 सेमी"
+          ],
+          "answer": 2,
+          "explanation": "भुजा = √(8² + 15²) = 17 सेमी। परिमाप = 4 × 17 = 68 सेमी।",
+          "question_en": "The diagonals of a rhombus are 16 cm and 30 cm. What is its perimeter (in cm)?",
+          "options_en": [
+            "64 cm",
+            "72 cm",
+            "68 cm",
+            "60 cm"
+          ],
+          "explanation_en": "Side = √(8² + 15²) = 17 cm. Perimeter = 4 × 17 = 68 cm."
+        },
+        {
+          "id": "m21",
+          "topic": "Trigonometry",
+          "difficulty": "Moderate",
+          "question": "यदि sec θ + tan θ = 4 है, तो cos θ का मान क्या होगा?",
+          "options": [
+            "4/17",
+            "15/17",
+            "8/17",
+            "17/8"
+          ],
+          "answer": 2,
+          "explanation": "sec θ - tan θ = 1/4 ⇒ 2 sec θ = 17/4 ⇒ sec θ = 17/8 ⇒ cos θ = 8/17।",
+          "question_en": "If sec θ + tan θ = 4, what is the value of cos θ?",
+          "options_en": [
+            "4/17",
+            "15/17",
+            "8/17",
+            "17/8"
+          ],
+          "explanation_en": "sec θ - tan θ = 1/4 ⇒ 2 sec θ = 17/4 ⇒ cos θ = 8/17."
+        },
+        {
+          "id": "m22",
+          "topic": "Trigonometry",
+          "difficulty": "Difficult",
+          "question": "(sin⁴θ - cos⁴θ + 1) cosec²θ का मान क्या होगा?",
+          "options": [
+            "2",
+            "1",
+            "0",
+            "4"
+          ],
+          "answer": 0,
+          "explanation": "(sin²θ - cos²θ + 1) cosec²θ = (2 sin²θ) cosec²θ = 2।",
+          "question_en": "What is the value of (sin⁴θ - cos⁴θ + 1) cosec²θ?",
+          "options_en": [
+            "2",
+            "1",
+            "0",
+            "4"
+          ],
+          "explanation_en": "(sin²θ - cos²θ + 1) cosec²θ = (2 sin²θ) cosec²θ = 2."
+        },
+        {
+          "id": "m23",
+          "topic": "Trigonometry (Height & Distance)",
+          "difficulty": "Moderate",
+          "question": "एक 60 मीटर ऊँची मीनार के शीर्ष से, एक इमारत के शीर्ष और तल के अवनमन कोण क्रमशः 30° और 60° हैं। इमारत की ऊँचाई (मीटर में) क्या है?",
+          "options": [
+            "20√3 मीटर",
+            "40 मीटर",
+            "45 मीटर",
+            "30 मीटर"
+          ],
+          "answer": 1,
+          "explanation": "दूरी = 60 / tan 60° = 20√3। ऊँचाई अंतर = 20√3 × tan 30° = 20। इमारत की ऊँचाई = 60 - 20 = 40 मीटर।",
+          "question_en": "From the top of a 60 m high tower, the angles of depression of the top and bottom of a building are 30° and 60° respectively. What is the height of the building (in metres)?",
+          "options_en": [
+            "20√3 m",
+            "40 m",
+            "45 m",
+            "30 m"
+          ],
+          "explanation_en": "Distance d = 60/√3 = 20√3. Height difference = 20√3 × tan 30° = 20 m. Building height = 60 - 20 = 40 m."
+        },
+        {
+          "id": "m24",
+          "topic": "Statistics",
+          "difficulty": "Moderate",
+          "question": "निम्नलिखित आँकड़ों का माध्यिका (Median) और बहुलक (Mode) का योग ज्ञात कीजिए: 12, 15, 11, 15, 18, 20, 15, 13, 19",
+          "options": [
+            "32",
+            "28",
+            "30",
+            "29"
+          ],
+          "answer": 2,
+          "explanation": "आरोही क्रम: 11, 12, 13, 15, 15, 15, 18, 19, 20। माध्यिका = 15, बहुलक = 15। योग = 30।",
+          "question_en": "Find the sum of the Median and Mode of the following data: 12, 15, 11, 15, 18, 20, 15, 13, 19",
+          "options_en": [
+            "32",
+            "28",
+            "30",
+            "29"
+          ],
+          "explanation_en": "Sorted: 11, 12, 13, 15, 15, 15, 18, 19, 20. Median = 15, Mode = 15. Sum = 30."
+        },
+        {
+          "id": "m25",
+          "topic": "Statistics",
+          "difficulty": "Difficult",
+          "question": "5 प्रेक्षणों 4, 6, 8, 10, 12 का मानक विचलन (Standard Deviation) क्या होगा?",
+          "options": [
+            "√10",
+            "4",
+            "8",
+            "2√2"
+          ],
+          "answer": 3,
+          "explanation": "माध्य = 8। प्रसरण = (16 + 4 + 0 + 4 + 16)/5 = 8। मानक विचलन = √8 = 2√2।",
+          "question_en": "What is the Standard Deviation of the 5 observations 4, 6, 8, 10, 12?",
+          "options_en": [
+            "√10",
+            "4",
+            "8",
+            "2√2"
+          ],
+          "explanation_en": "Mean = 8. Variance = (16+4+0+4+16)/5 = 8. SD = √8 = 2√2."
+        },
+        {
+          "id": "m26",
+          "topic": "Statistics",
+          "difficulty": "Moderate",
+          "question": "यदि किसी बंटन का माध्य 24.6 और माध्यिका 25.2 है, तो आनुभविक संबंध (Empirical Formula) के अनुसार इसका बहुलक (Mode) क्या होगा?",
+          "options": [
+            "27.2",
+            "26.4",
+            "24.0",
+            "25.8"
+          ],
+          "answer": 1,
+          "explanation": "Mode = 3(25.2) - 2(24.6) = 75.6 - 49.2 = 26.4।",
+          "question_en": "If the Mean of a distribution is 24.6 and the Median is 25.2, what is its Mode using the empirical formula?",
+          "options_en": [
+            "27.2",
+            "26.4",
+            "24.0",
+            "25.8"
+          ],
+          "explanation_en": "Mode = 3(25.2) - 2(24.6) = 75.6 - 49.2 = 26.4."
+        },
+        {
+          "id": "m27",
+          "topic": "Probability",
+          "difficulty": "Moderate",
+          "question": "दो निष्पक्ष पासों (Dice) को एक साथ फेंका जाता है। दोनों पासों पर आने वाली संख्याओं का योग कम से कम 10 होने की प्रायिकता क्या होगी?",
+          "options": [
+            "5/36",
+            "1/12",
+            "1/6",
+            "1/9"
+          ],
+          "answer": 2,
+          "explanation": "अनुकूल परिणाम (योग ≥ 10): (4,6), (5,5), (6,4), (5,6), (6,5), (6,6) = 6। प्रायिकता = 6/36 = 1/6।",
+          "question_en": "Two fair dice are thrown simultaneously. What is the probability of getting a sum of at least 10?",
+          "options_en": [
+            "5/36",
+            "1/12",
+            "1/6",
+            "1/9"
+          ],
+          "explanation_en": "Favourable outcomes (sum ≥ 10): (4,6), (5,5), (6,4), (5,6), (6,5), (6,6) = 6. Probability = 6/36 = 1/6."
+        },
+        {
+          "id": "m28",
+          "topic": "Probability",
+          "difficulty": "Difficult",
+          "question": "एक थैले में 5 लाल, 4 नीली और 3 हरी गेंदें हैं। यदि यादृच्छिक रूप से 2 गेंदें निकाली जाती हैं, तो दोनों गेंदों के एक ही रंग के होने की प्रायिकता क्या होगी?",
+          "options": [
+            "1/3",
+            "21/66",
+            "19/66",
+            "17/66"
+          ],
+          "answer": 2,
+          "explanation": "[C(5,2) + C(4,2) + C(3,2)] / C(12,2) = (10 + 6 + 3) / 66 = 19/66।",
+          "question_en": "A bag contains 5 red, 4 blue, and 3 green balls. If 2 balls are drawn at random, what is the probability that both balls are of the same colour?",
+          "options_en": [
+            "1/3",
+            "21/66",
+            "19/66",
+            "17/66"
+          ],
+          "explanation_en": "[C(5,2)+C(4,2)+C(3,2)] / C(12,2) = (10+6+3)/66 = 19/66."
+        },
+        {
+          "id": "m29",
+          "topic": "Data Interpretation",
+          "difficulty": "Moderate",
+          "question": "नीचे दी गई तालिका 4 वर्षों में दो कंपनियों A और B की बिक्री (लाख ₹ में) दर्शाती है:\n<table><tr><th>वर्ष</th><th>कंपनी A</th><th>कंपनी B</th></tr><tr><td>2022</td><td>120</td><td>150</td></tr><tr><td>2023</td><td>140</td><td>160</td></tr><tr><td>2024</td><td>180</td><td>140</td></tr><tr><td>2025</td><td>160</td><td>190</td></tr></table>\nसभी 4 वर्षों में कंपनी A की कुल बिक्री, कंपनी B की कुल बिक्री से कितने प्रतिशत कम है?",
+          "options": [
+            "5.50%",
+            "6.25%",
+            "8.25%",
+            "7.15%"
+          ],
+          "answer": 1,
+          "explanation": "A = 600, B = 640। अंतर = 40। प्रतिशत कम = (40 / 640) × 100 = 6.25%।",
+          "question_en": "The table below shows the sales (in ₹ lakh) of two companies A and B over 4 years:\n<table><tr><th>Year</th><th>Company A</th><th>Company B</th></tr><tr><td>2022</td><td>120</td><td>150</td></tr><tr><td>2023</td><td>140</td><td>160</td></tr><tr><td>2024</td><td>180</td><td>140</td></tr><tr><td>2025</td><td>160</td><td>190</td></tr></table>\nTotal sales of Company A across all 4 years is what percentage less than that of Company B?",
+          "options_en": [
+            "5.50%",
+            "6.25%",
+            "8.25%",
+            "7.15%"
+          ],
+          "explanation_en": "A = 600, B = 640. Diff = 40. % less = (40/640)×100 = 6.25%."
+        },
+        {
+          "id": "m30",
+          "topic": "Data Interpretation",
+          "difficulty": "Difficult",
+          "question": "एक पाई-चार्ट में एक परिवार का मासिक व्यय (कुल ₹72,000) दर्शाया गया है: भोजन = 120°, किराया = 90°, शिक्षा = 60°, बचत = 54°, अन्य = 36°। शिक्षा और बचत पर कुल मिलाकर कितनी राशि (₹ में) है?",
+          "options": [
+            "₹21,600",
+            "₹24,000",
+            "₹22,800",
+            "₹25,200"
+          ],
+          "answer": 2,
+          "explanation": "(114° / 360°) × 72000 = 114 × 200 = ₹22,800।",
+          "question_en": "A pie chart shows a family's monthly expenditure (Total ₹72,000): Food = 120°, Rent = 90°, Education = 60°, Savings = 54°, Others = 36°. What is the combined amount (in ₹) for Education and Savings?",
+          "options_en": [
+            "₹21,600",
+            "₹24,000",
+            "₹22,800",
+            "₹25,200"
+          ],
+          "explanation_en": "(114° / 360°) × 72000 = 114 × 200 = ₹22,800."
+        }
+      ]
+    },
+    {
+      "id": "reasoning",
+      "name": "Reasoning & General Intelligence",
+      "timeMin": 30,
+      "questions": [
+        {
+          "id": "r1",
+          "topic": "Sitting Arrangement",
+          "difficulty": "Difficult",
+          "question": "छह मित्र P, Q, R, S, T और U एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं। P, T के दाएँ से दूसरे स्थान पर है। S, P और Q के ठीक बीच में बैठा है। R, Q के ठीक दाएँ बैठा है। U के ठीक दाएँ कौन बैठा है?",
+          "options": [
+            "P",
+            "S",
+            "R",
+            "T"
+          ],
+          "answer": 0,
+          "explanation": "केंद्र की ओर मुख में वामावर्त दिशा = दाएँ। वामावर्त क्रम: T - U - P - S - Q - R। अतः U के ठीक दाएँ P बैठा है।",
+          "question_en": "Six friends P, Q, R, S, T, and U are sitting around a circular table facing the centre. P is second to the right of T. S is sitting exactly between P and Q. R is to the immediate right of Q. Who is sitting to the immediate right of U?",
+          "options_en": [
+            "P",
+            "S",
+            "R",
+            "T"
+          ],
+          "explanation_en": "Counter-clockwise (right) order: T - U - P - S - Q - R. Thus P is to the immediate right of U."
+        },
+        {
+          "id": "r2",
+          "topic": "Sitting Arrangement",
+          "difficulty": "Moderate",
+          "question": "सात व्यक्ति A, B, C, D, E, F और G उत्तर की ओर मुख करके एक सीधी पंक्ति में बैठे हैं। C, D के बाएँ से तीसरे स्थान पर है और दोनों में से कोई भी छोर पर नहीं है। B, पंक्ति के दाएँ छोर से दूसरे स्थान पर है। A, C के ठीक बाएँ बैठा है। E, G के ठीक दाएँ और D के ठीक बाएँ बैठा है। पंक्ति के ठीक मध्य में कौन बैठा है?",
+          "options": [
+            "C",
+            "G",
+            "E",
+            "D"
+          ],
+          "answer": 2,
+          "explanation": "बाएँ से दाएँ क्रम: A(1), C(2), G(3), E(4), D(5), B(6), F(7)। अतः ठीक मध्य (चौथे स्थान) में E बैठा है।",
+          "question_en": "Seven persons A, B, C, D, E, F, and G are sitting in a straight row facing North. C is third to the left of D and neither is at an extreme end. B is second from the right end. A is to the immediate left of C. E is to the immediate right of G and immediate left of D. Who sits in the exact middle of the row?",
+          "options_en": [
+            "C",
+            "G",
+            "E",
+            "D"
+          ],
+          "explanation_en": "Left to right order: A(1), C(2), G(3), E(4), D(5), B(6), F(7). Middle (4th) = E."
+        },
+        {
+          "id": "r3",
+          "topic": "Sitting Arrangement",
+          "difficulty": "Difficult",
+          "question": "आठ मित्र A, B, C, D, E, F, G और H एक वर्गाकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं (4 कोनों पर और 4 भुजाओं के मध्य में)। A कोने पर बैठा है और H के ठीक विपरीत है। B, A के ठीक दाएँ है। C, B के दाएँ से दूसरे स्थान पर है। D, H के ठीक दाएँ है। E, C के ठीक विपरीत है और F, A व C के बीच में है। G के ठीक बाएँ कौन बैठा है?",
+          "options": [
+            "C",
+            "H",
+            "E",
+            "D"
+          ],
+          "answer": 3,
+          "explanation": "वामावर्त (दाएँ) क्रम: A(1, कोना), B(2), F(3, कोना), C(4), H(5, कोना), D(6), G(7, कोना), E(8)। G के ठीक बाएँ (दक्षिणावर्त) D बैठा है।",
+          "question_en": "Eight friends A, B, C, D, E, F, G, and H sit around a square table facing the centre (4 at corners, 4 at mid-sides). A sits at a corner opposite H. B is immediate right of A. C is second to the right of B. D is immediate right of H. E is opposite C, and F is between A and C. Who sits to the immediate left of G?",
+          "options_en": [
+            "C",
+            "H",
+            "E",
+            "D"
+          ],
+          "explanation_en": "Counter-clockwise (right) order: A(1), B(2), F(3), C(4), H(5), D(6), G(7), E(8). Immediate left (clockwise) of G is D."
+        },
+        {
+          "id": "r4",
+          "topic": "Sitting Arrangement",
+          "difficulty": "Moderate",
+          "question": "पाँच छात्र P, Q, R, S और T एक बेंच पर दक्षिण की ओर मुख करके बैठे हैं। P, Q के ठीक दाएँ बैठा है। S किसी एक छोर पर बैठा है और R, S के ठीक बाएँ बैठा है। T, P और R के ठीक बीच में बैठा है। छात्रों के दृष्टिकोण से सबसे बाएँ छोर पर कौन बैठा है?",
+          "options": [
+            "P",
+            "Q",
+            "R",
+            "S"
+          ],
+          "answer": 1,
+          "explanation": "दक्षिण की ओर मुख में, स्क्रीन के बाएँ से दाएँ क्रम: S - R - T - P - Q। छात्रों के दृष्टिकोण से सबसे बाएँ छोर पर Q बैठा है।",
+          "question_en": "Five students P, Q, R, S, and T sit on a bench facing South. P is immediate right of Q. S sits at one end and R is immediate left of S. T sits between P and R. Who sits at the extreme left end from the students' perspective?",
+          "options_en": [
+            "P",
+            "Q",
+            "R",
+            "S"
+          ],
+          "explanation_en": "Facing South, viewer's left-to-right order is S - R - T - P - Q. Students' extreme left end = Q."
+        },
+        {
+          "id": "r5",
+          "topic": "Critical Thinking",
+          "difficulty": "Moderate",
+          "question": "कथन: 'सरकार ने सभी शहरी अस्पतालों में डिजिटल स्वास्थ्य रिकॉर्ड अनिवार्य करने का निर्णय लिया है।'\nपूर्वधारणाएँ:\nI. अस्पतालों के पास डिजिटल रिकॉर्ड बनाए रखने के लिए आवश्यक बुनियादी ढाँचा या क्षमता विकसित करने की संभावना है।\nII. डिजिटल स्वास्थ्य रिकॉर्ड रोगियों के इलाज की दक्षता में सुधार कर सकते हैं।\nनिम्नलिखित में से कौन-सी पूर्वधारणा अंतर्निहित है?",
+          "options": [
+            "I और II दोनों अंतर्निहित हैं",
+            "न तो I और न ही II अंतर्निहित है",
+            "केवल I अंतर्निहित है",
+            "केवल II अंतर्निहित है"
+          ],
+          "answer": 0,
+          "explanation": "कोई भी नीति लागू करने के पीछे यही पूर्वधारणा होती है कि उसे लागू किया जा सकता है (I) और उससे लाभ होगा (II)।",
+          "question_en": "Statement: 'The government has decided to make digital health records mandatory in all urban hospitals.'\nAssumptions:\nI. Hospitals have or can develop the required infrastructure to maintain digital records.\nII. Digital health records can improve patient treatment efficiency.\nWhich assumption(s) is/are implicit?",
+          "options_en": [
+            "Both I and II are implicit",
+            "Neither I nor II is implicit",
+            "Only I is implicit",
+            "Only II is implicit"
+          ],
+          "explanation_en": "Implementing any policy implicitly assumes feasibility (I) and expected benefit (II)."
+        },
+        {
+          "id": "r6",
+          "topic": "Critical Thinking",
+          "difficulty": "Difficult",
+          "question": "कथन: 'पिछले दो वर्षों में देश के प्रमुख शहरों में ई-कचरे (E-waste) के उत्पादन में 35% की वृद्धि हुई है।'\nकार्यवाही (Course of Action):\nI. सरकार को इलेक्ट्रॉनिक उपकरणों के पुनर्चक्रण (Recycling) के लिए अधिकृत केंद्र बढ़ाने चाहिए।\nII. नागरिकों को सभी इलेक्ट्रॉनिक उपकरणों का उपयोग तुरंत बंद कर देना चाहिए।\nकौन-सी कार्यवाही तार्किक रूप से अनुसरण करती है?",
+          "options": [
+            "न तो I और न ही II",
+            "I और II दोनों अनुसरण करती हैं",
+            "केवल II अनुसरण करती है",
+            "केवल I अनुसरण करती है"
+          ],
+          "answer": 3,
+          "explanation": "पुनर्चक्रण केंद्र बढ़ाना व्यावहारिक समाधान है (I), जबकि इलेक्ट्रॉनिक उपकरणों का उपयोग पूरी तरह बंद करना अव्यावहारिक और अतिवादी कदम है (II)।",
+          "question_en": "Statement: 'E-waste generation in major cities has increased by 35% over the last two years.'\nCourses of Action:\nI. The government should expand authorized e-waste recycling centres.\nII. Citizens should immediately stop using all electronic devices.\nWhich course of action logically follows?",
+          "options_en": [
+            "Neither I nor II follows",
+            "Both I and II follow",
+            "Only II follows",
+            "Only I follows"
+          ],
+          "explanation_en": "Expanding recycling centres (I) is practical; banning all electronics (II) is extreme and impractical."
+        },
+        {
+          "id": "r7",
+          "topic": "Critical Thinking",
+          "difficulty": "Difficult",
+          "question": "कथन: 'क्या कॉलेज स्तर पर उपस्थिति (Attendance) की अनिवार्यता समाप्त कर देनी चाहिए?'\nतर्क:\nI. हाँ, इससे छात्रों को स्व-अध्ययन और कौशल विकास पर ध्यान केंद्रित करने की स्वतंत्रता मिलेगी।\nII. नहीं, नियमित कक्षाओं के बिना अधिकांश छात्र अनुशासनहीन हो जाएँगे और शैक्षणिक गुणवत्ता गिर सकती है।\nकौन-सा तर्क मजबूत है?",
+          "options": [
+            "I और II दोनों मजबूत हैं",
+            "केवल II मजबूत है",
+            "न तो I और न ही II मजबूत है",
+            "केवल I मजबूत है"
+          ],
+          "answer": 0,
+          "explanation": "दोनों तर्क संतुलित और विषय से सीधे जुड़े हुए व्यावहारिक दृष्टिकोण प्रस्तुत करते हैं।",
+          "question_en": "Statement: 'Should mandatory attendance at the college level be abolished?'\nArguments:\nI. Yes, it will give students freedom to focus on self-study and skill development.\nII. No, without regular classes most students may become undisciplined and academic quality may drop.\nWhich argument is strong?",
+          "options_en": [
+            "Both I and II are strong",
+            "Only II is strong",
+            "Neither I nor II is strong",
+            "Only I is strong"
+          ],
+          "explanation_en": "Both arguments present balanced, practical perspectives directly relevant to the issue."
+        },
+        {
+          "id": "r8",
+          "topic": "Critical Thinking",
+          "difficulty": "Moderate",
+          "question": "कथन I: इस वर्ष मानसून के दौरान क्षेत्र में सामान्य से 40% कम वर्षा हुई।\nकथन II: क्षेत्र के कई जलाशयों में जल स्तर खतरे के निशान से नीचे चला गया है और सिंचाई प्रभावित हुई है।\nसही संबंध चुनें:",
+          "options": [
+            "कथन I कारण है और कथन II इसका प्रभाव है",
+            "कथन II कारण है और कथन I इसका प्रभाव है",
+            "दोनों किसी सामान्य कारण के प्रभाव हैं",
+            "दोनों स्वतंत्र कारण हैं"
+          ],
+          "answer": 0,
+          "explanation": "कम वर्षा (I) के कारण ही जलाशयों का जल स्तर गिरा और सिंचाई प्रभावित हुई (II)।",
+          "question_en": "Statement I: The region received 40% below-normal rainfall during this monsoon.\nStatement II: Water levels in several reservoirs fell below the danger mark, affecting irrigation.\nSelect the correct relationship:",
+          "options_en": [
+            "Statement I is the cause and Statement II is its effect",
+            "Statement II is the cause and Statement I is its effect",
+            "Both are effects of a common cause",
+            "Both are independent causes"
+          ],
+          "explanation_en": "Deficient rainfall (I) directly caused reservoir depletion and irrigation impact (II)."
+        },
+        {
+          "id": "r9",
+          "topic": "Equality & Inequality",
+          "difficulty": "Moderate",
+          "question": "कथन: P ≥ Q > R = S ≤ T < U\nनिष्कर्ष:\nI. P > S\nII. U > R",
+          "options": [
+            "केवल II सत्य है",
+            "न तो I और न ही II सत्य है",
+            "I और II दोनों सत्य हैं",
+            "केवल I सत्य है"
+          ],
+          "answer": 2,
+          "explanation": "P ≥ Q > R = S ⇒ P > S (सत्य)। R = S ≤ T < U ⇒ R < U अर्थात U > R (सत्य)।",
+          "question_en": "Statement: P ≥ Q > R = S ≤ T < U\nConclusions:\nI. P > S\nII. U > R",
+          "options_en": [
+            "Only II is true",
+            "Neither I nor II is true",
+            "Both I and II are true",
+            "Only I is true"
+          ],
+          "explanation_en": "P ≥ Q > R = S ⇒ P > S (True). R = S ≤ T < U ⇒ U > R (True)."
+        },
+        {
+          "id": "r10",
+          "topic": "Equality & Inequality",
+          "difficulty": "Difficult",
+          "question": "कथन: A < B ≤ C = D; E > D ≥ F\nनिष्कर्ष:\nI. E > A\nII. F ≤ C",
+          "options": [
+            "केवल II सत्य है",
+            "केवल I सत्य है",
+            "न तो I और न ही II सत्य है",
+            "I और II दोनों सत्य हैं"
+          ],
+          "answer": 3,
+          "explanation": "A < B ≤ C = D < E ⇒ E > A (सत्य)। C = D ≥ F ⇒ F ≤ C (सत्य)।",
+          "question_en": "Statement: A < B ≤ C = D; E > D ≥ F\nConclusions:\nI. E > A\nII. F ≤ C",
+          "options_en": [
+            "Only II is true",
+            "Only I is true",
+            "Neither I nor II is true",
+            "Both I and II are true"
+          ],
+          "explanation_en": "A < B ≤ C = D < E ⇒ E > A (True). C = D ≥ F ⇒ F ≤ C (True)."
+        },
+        {
+          "id": "r11",
+          "topic": "Equality & Inequality",
+          "difficulty": "Difficult",
+          "question": "निम्नलिखित व्यंजक में M > K और L ≤ N दोनों को निश्चित रूप से सत्य बनाने के लिए प्रश्न चिह्नों (?) के स्थान पर क्रमशः कौन-से चिह्न आने चाहिए?\nM ? N ≥ O ? L = K",
+          "options": [
+            "<, ≤",
+            ">, ≥",
+            "≤, >",
+            "=, <"
+          ],
+          "answer": 1,
+          "explanation": "M > N ≥ O ≥ L = K रखने पर M > K सत्य है और N ≥ O ≥ L से L ≤ N भी सत्य होता है।",
+          "question_en": "Which symbols should replace the question marks (?) respectively to make both M > K and L ≤ N definitely true?\nM ? N ≥ O ? L = K",
+          "options_en": [
+            "<, ≤",
+            ">, ≥",
+            "≤, >",
+            "=, <"
+          ],
+          "explanation_en": "M > N ≥ O ≥ L = K ensures both M > K and L ≤ N."
+        },
+        {
+          "id": "r12",
+          "topic": "Analytical Reasoning (Blood Relation)",
+          "difficulty": "Difficult",
+          "question": "यदि 'A + B' का अर्थ है 'A, B का पिता है', 'A - B' का अर्थ है 'A, B की माता है', 'A × B' का अर्थ है 'A, B का भाई है' और 'A ÷ B' का अर्थ है 'A, B की बहन है', तो व्यंजक 'P × Q - R ÷ S + T' में P का S से क्या संबंध है?",
+          "options": [
+            "चाचा (Paternal Uncle)",
+            "मामा (Maternal Uncle)",
+            "भाई",
+            "पिता"
+          ],
+          "answer": 1,
+          "explanation": "R, S की बहन है और Q, R की माता है ⇒ Q, S की माता है। P, Q का भाई है ⇒ P, S का मामा है।",
+          "question_en": "If 'A + B' means 'A is father of B', 'A - B' means 'A is mother of B', 'A × B' means 'A is brother of B', and 'A ÷ B' means 'A is sister of B', how is P related to S in 'P × Q - R ÷ S + T'?",
+          "options_en": [
+            "Paternal Uncle",
+            "Maternal Uncle",
+            "Brother",
+            "Father"
+          ],
+          "explanation_en": "R is sister of S and Q is mother of R ⇒ Q is mother of S. P is brother of Q ⇒ P is S's maternal uncle."
+        },
+        {
+          "id": "r13",
+          "topic": "Analytical Reasoning (Direction)",
+          "difficulty": "Moderate",
+          "question": "रोहित अपने घर से उत्तर की ओर 12 मीटर चलता है, फिर दाएँ मुड़कर 15 मीटर चलता है। इसके बाद वह दाएँ मुड़कर 20 मीटर चलता है और फिर दाएँ मुड़कर 15 मीटर चलता है। अंत में वह बाएँ मुड़कर 4 मीटर चलता है। वह अपने घर से कितनी दूर और किस दिशा में है?",
+          "options": [
+            "8 मीटर, दक्षिण",
+            "12 मीटर, दक्षिण",
+            "16 मीटर, दक्षिण",
+            "12 मीटर, उत्तर"
+          ],
+          "answer": 1,
+          "explanation": "प्रारंभ (0,0) → (0,12) → (15,12) → (15,-8) → (0,-8) → बाएँ मुड़कर (दक्षिण की ओर) 4 मीटर → (0,-12)। घर से दूरी = 12 मीटर, दिशा = दक्षिण।",
+          "question_en": "Rohit walks 12 m North from his home, turns right and walks 15 m. Then he turns right and walks 20 m, then turns right and walks 15 m. Finally, he turns left and walks 4 m. How far and in which direction is he from his home?",
+          "options_en": [
+            "8 m, South",
+            "12 m, South",
+            "16 m, South",
+            "12 m, North"
+          ],
+          "explanation_en": "Path: (0,0) → (0,12) → (15,12) → (15,-8) → (0,-8) → (0,-12). Distance = 12 m South."
+        },
+        {
+          "id": "r14",
+          "topic": "Analytical Reasoning (Order & Ranking)",
+          "difficulty": "Moderate",
+          "question": "एक पंक्ति में, अमन बाएँ से 18वें स्थान पर है और भरत दाएँ से 24वें स्थान पर है। जब वे दोनों आपस में अपना स्थान बदल लेते हैं, तो अमन बाएँ से 29वें स्थान पर आ जाता है। पंक्ति में कुल कितने व्यक्ति हैं?",
+          "options": [
+            "51",
+            "53",
+            "52",
+            "50"
+          ],
+          "answer": 2,
+          "explanation": "कुल व्यक्ति = अमन का नया स्थान (29) + भरत का पुराना स्थान (24) - 1 = 52।",
+          "question_en": "In a row, Aman is 18th from the left and Bharat is 24th from the right. When they interchange positions, Aman becomes 29th from the left. How many persons are in the row?",
+          "options_en": [
+            "51",
+            "53",
+            "52",
+            "50"
+          ],
+          "explanation_en": "Total = 29 + 24 - 1 = 52."
+        },
+        {
+          "id": "r15",
+          "topic": "Analytical Reasoning (Puzzle)",
+          "difficulty": "Difficult",
+          "question": "पाँच बॉक्स A, B, C, D और E एक के ऊपर एक रखे हैं। C, A के ठीक ऊपर है। B सबसे नीचे नहीं है और E के ठीक ऊपर है। D, A के नीचे है लेकिन सबसे नीचे नहीं है। यदि E सबसे नीचे है, तो सबसे ऊपर कौन-सा बॉक्स है?",
+          "options": [
+            "A",
+            "D",
+            "C",
+            "B"
+          ],
+          "answer": 2,
+          "explanation": "नीचे से ऊपर क्रम: E(1), B(2), D(3), A(4), C(5)। अतः सबसे ऊपर C है।",
+          "question_en": "Five boxes A, B, C, D, and E are stacked one above another. C is just above A. B is not at the bottommost position and is just above E. D is below A but not at the bottom. If E is at the bottom, which box is at the top?",
+          "options_en": [
+            "A",
+            "D",
+            "C",
+            "B"
+          ],
+          "explanation_en": "Bottom to top: E, B, D, A, C. Topmost = C."
+        },
+        {
+          "id": "r16",
+          "topic": "Syllogism",
+          "difficulty": "Moderate",
+          "question": "कथन:\nसभी लैपटॉप, कंप्यूटर हैं।\nकुछ कंप्यूटर, टैबलेट हैं।\nकोई टैबलेट, फोन नहीं है।\nनिष्कर्ष:\nI. कुछ कंप्यूटर, फोन नहीं हैं।\nII. कुछ लैपटॉप, टैबलेट हैं।",
+          "options": [
+            "न तो I और न ही II",
+            "I और II दोनों अनुसरण करते हैं",
+            "केवल I अनुसरण करता है",
+            "केवल II अनुसरण करता है"
+          ],
+          "answer": 2,
+          "explanation": "कंप्यूटर का जो भाग टैबलेट है वह कभी फोन नहीं हो सकता ⇒ I सत्य है। लैपटॉप और टैबलेट के बीच कोई निश्चित संबंध नहीं है ⇒ II असत्य है।",
+          "question_en": "Statements:\nAll laptops are computers.\nSome computers are tablets.\nNo tablet is a phone.\nConclusions:\nI. Some computers are not phones.\nII. Some laptops are tablets.",
+          "options_en": [
+            "Neither I nor II follows",
+            "Both I and II follow",
+            "Only I follows",
+            "Only II follows"
+          ],
+          "explanation_en": "Computers that are tablets cannot be phones (I follows). No definite relation between laptops and tablets (II does not follow)."
+        },
+        {
+          "id": "r17",
+          "topic": "Syllogism",
+          "difficulty": "Difficult",
+          "question": "कथन:\nकेवल कुछ नदी, झील हैं।\nसभी झील, समुद्र हैं।\nनिष्कर्ष:\nI. सभी नदी के समुद्र होने की संभावना है।\nII. कुछ समुद्र, नदी हैं।",
+          "options": [
+            "न तो I और न ही II",
+            "केवल II अनुसरण करता है",
+            "केवल I अनुसरण करता है",
+            "I और II दोनों अनुसरण करते हैं"
+          ],
+          "answer": 3,
+          "explanation": "कुछ नदी झील हैं और सभी झील समुद्र हैं ⇒ कुछ नदी निश्चित रूप से समुद्र हैं (II सत्य)। 'केवल कुछ नदी झील हैं' का अर्थ है कुछ नदी झील नहीं हैं, पर वे समुद्र हो सकती हैं ⇒ I (संभावना) भी सत्य है।",
+          "question_en": "Statements:\nOnly a few rivers are lakes.\nAll lakes are seas.\nConclusions:\nI. All rivers being seas is a possibility.\nII. Some seas are rivers.",
+          "options_en": [
+            "Neither I nor II follows",
+            "Only II follows",
+            "Only I follows",
+            "Both I and II follow"
+          ],
+          "explanation_en": "Some rivers are lakes which are all seas ⇒ Some seas are rivers (II). Rivers not lakes can still be seas (I possibility)."
+        },
+        {
+          "id": "r18",
+          "topic": "Coding-Decoding",
+          "difficulty": "Moderate",
+          "question": "एक निश्चित कूट भाषा में, 'VICTORY' को 'YLFWRUB' लिखा जाता है। उसी कूट भाषा में 'SUCCESS' को क्या लिखा जाएगा?",
+          "options": [
+            "VXEFHVV",
+            "VXFFHVV",
+            "UXFFHVV",
+            "VXFFHUV"
+          ],
+          "answer": 1,
+          "explanation": "प्रत्येक अक्षर में +3 जोड़ा गया है: V+3=Y, I+3=L, C+3=F... इसी प्रकार S+3=V, U+3=X, C+3=F, C+3=F, E+3=H, S+3=V, S+3=V → VXFFHVV।",
+          "question_en": "In a certain code language, 'VICTORY' is written as 'YLFWRUB'. How will 'SUCCESS' be written in that code?",
+          "options_en": [
+            "VXEFHVV",
+            "VXFFHVV",
+            "UXFFHVV",
+            "VXFFHUV"
+          ],
+          "explanation_en": "Each letter shifts by +3: S+3=V, U+3=X, C+3=F, C+3=F, E+3=H, S+3=V, S+3=V → VXFFHVV."
+        },
+        {
+          "id": "r19",
+          "topic": "Coding-Decoding",
+          "difficulty": "Difficult",
+          "question": "यदि किसी कूट भाषा में 'MANGO' को '50' और 'APPLE' को '50' लिखा जाता है, तो 'ORANGE' को क्या लिखा जाएगा?",
+          "options": [
+            "62",
+            "60",
+            "64",
+            "58"
+          ],
+          "answer": 1,
+          "explanation": "अक्षरों के स्थानीय मानों का योग: M(13)+A(1)+N(14)+G(7)+O(15) = 50। A(1)+P(16)+P(16)+L(12)+E(5) = 50। ORANGE = 15+18+1+14+7+5 = 60।",
+          "question_en": "If 'MANGO' is coded as '50' and 'APPLE' as '50', how will 'ORANGE' be coded?",
+          "options_en": [
+            "62",
+            "60",
+            "64",
+            "58"
+          ],
+          "explanation_en": "Sum of letter positions: O(15)+R(18)+A(1)+N(14)+G(7)+E(5) = 60."
+        },
+        {
+          "id": "r20",
+          "topic": "Number Series",
+          "difficulty": "Difficult",
+          "question": "निम्नलिखित श्रृंखला में प्रश्नवाचक चिह्न (?) के स्थान पर क्या आएगा?\n7, 15, 32, 67, 138, ?",
+          "options": [
+            "276",
+            "279",
+            "281",
+            "285"
+          ],
+          "answer": 2,
+          "explanation": "7×2+1=15, 15×2+2=32, 32×2+3=67, 67×2+4=138, 138×2+5=281।",
+          "question_en": "What will come in place of the question mark (?) in the series?\n7, 15, 32, 67, 138, ?",
+          "options_en": [
+            "276",
+            "279",
+            "281",
+            "285"
+          ],
+          "explanation_en": "7×2+1=15, 15×2+2=32, 32×2+3=67, 67×2+4=138, 138×2+5=281."
+        },
+        {
+          "id": "r21",
+          "topic": "Alphabet Series",
+          "difficulty": "Moderate",
+          "question": "निम्नलिखित अक्षर-श्रृंखला में अगला पद क्या होगा?\nAEI, FJN, KOS, PTX, ?",
+          "options": [
+            "VZC",
+            "UYC",
+            "TYC",
+            "UYD"
+          ],
+          "answer": 1,
+          "explanation": "प्रत्येक अक्षर में +5 जोड़ा गया है: A(+5)→F(+5)→K(+5)→P(+5)→U; E(+5)→J(+5)→O(+5)→T(+5)→Y; I(+5)→N(+5)→S(+5)→X(+5)→C। अतः अगला पद UYC है।",
+          "question_en": "What will be the next term in the letter series?\nAEI, FJN, KOS, PTX, ?",
+          "options_en": [
+            "VZC",
+            "UYC",
+            "TYC",
+            "UYD"
+          ],
+          "explanation_en": "Each letter increases by +5: P+5=U, T+5=Y, X+5=C → UYC."
+        },
+        {
+          "id": "r22",
+          "topic": "Analogy",
+          "difficulty": "Moderate",
+          "question": "उस विकल्प का चयन कीजिए जो तीसरे शब्द से उसी प्रकार संबंधित है जैसे दूसरा शब्द पहले शब्द से संबंधित है:\nकार्डियोलॉजी : हृदय :: नेफ्रोलॉजी : ?",
+          "options": [
+            "मस्तिष्क (Brain)",
+            "फेफड़े (Lungs)",
+            "वृक्क (Kidney)",
+            "यकृत (Liver)"
+          ],
+          "answer": 2,
+          "explanation": "कार्डियोलॉजी हृदय का अध्ययन है, उसी प्रकार नेफ्रोलॉजी वृक्क (Kidney) का अध्ययन है।",
+          "question_en": "Select the option related to the third word in the same way as the second is related to the first:\nCardiology : Heart :: Nephrology : ?",
+          "options_en": [
+            "Brain",
+            "Lungs",
+            "Kidney",
+            "Liver"
+          ],
+          "explanation_en": "Cardiology is the study of the heart; Nephrology is the study of kidneys."
+        },
+        {
+          "id": "r23",
+          "topic": "Classification (Odd One Out)",
+          "difficulty": "Moderate",
+          "question": "निम्नलिखित चार संख्या-युग्मों में से तीन एक निश्चित तरीके से समान हैं और एक भिन्न है। भिन्न युग्म का चयन कीजिए:",
+          "options": [
+            "(12, 132)",
+            "(16, 240)",
+            "(14, 210)",
+            "(18, 306)"
+          ],
+          "answer": 2,
+          "explanation": "12×11=132, 16×15=240, 18×17=306 [n(n-1)]। जबकि 14×15=210 [n(n+1)] है, अतः (14, 210) भिन्न है।",
+          "question_en": "Three of the following four number-pairs are alike in a certain way and one is different. Select the odd one:",
+          "options_en": [
+            "(12, 132)",
+            "(16, 240)",
+            "(14, 210)",
+            "(18, 306)"
+          ],
+          "explanation_en": "12×11=132, 16×15=240, 18×17=306 [n(n-1)], whereas 14×15=210 [n(n+1)]."
+        },
+        {
+          "id": "r24",
+          "topic": "Venn Diagram",
+          "difficulty": "Moderate",
+          "question": "एक सर्वेक्षण में 100 छात्रों में से 65 को गणित पसंद है, 55 को विज्ञान पसंद है और 25 को दोनों विषय पसंद हैं। कितने छात्रों को न तो गणित और न ही विज्ञान पसंद है?",
+          "options": [
+            "0",
+            "5",
+            "15",
+            "10"
+          ],
+          "answer": 1,
+          "explanation": "कम से कम एक विषय पसंद करने वाले = 65 + 55 - 25 = 95। कोई भी पसंद न करने वाले = 100 - 95 = 5।",
+          "question_en": "In a survey of 100 students, 65 like Maths, 55 like Science, and 25 like both. How many students like neither Maths nor Science?",
+          "options_en": [
+            "0",
+            "5",
+            "15",
+            "10"
+          ],
+          "explanation_en": "At least one = 65 + 55 - 25 = 95. Neither = 100 - 95 = 5."
+        },
+        {
+          "id": "r25",
+          "topic": "Word Building",
+          "difficulty": "Easy",
+          "question": "दिए गए शब्द 'ENVIRONMENT' के अक्षरों का उपयोग करके निम्नलिखित में से कौन-सा शब्द नहीं बनाया जा सकता?",
+          "options": [
+            "INVENT",
+            "REMOTE",
+            "MENTION",
+            "MOVEMENT"
+          ],
+          "answer": 3,
+          "explanation": "'MOVEMENT' में दो 'M' हैं, जबकि 'ENVIRONMENT' में केवल एक 'M' है।",
+          "question_en": "Which of the following words CANNOT be formed using the letters of the word 'ENVIRONMENT'?",
+          "options_en": [
+            "INVENT",
+            "REMOTE",
+            "MENTION",
+            "MOVEMENT"
+          ],
+          "explanation_en": "'MOVEMENT' requires two 'M's, while 'ENVIRONMENT' has only one 'M'."
+        },
+        {
+          "id": "r26",
+          "topic": "Spatial Orientation (Dice)",
+          "difficulty": "Moderate",
+          "question": "एक ही पासे की दो स्थितियाँ दी गई हैं। पहली स्थिति में फलक 2, 4, 6 दिखते हैं और दूसरी स्थिति में फलक 4, 5, 1 दिखते हैं। संख्या 6 के विपरीत फलक पर कौन-सी संख्या होगी (जब दोनों में 4 उभयनिष्ठ है और दक्षिणावर्त क्रम 4→6→2 तथा 4→5→1 है)?",
+          "options": [
+            "3",
+            "1",
+            "2",
+            "5"
+          ],
+          "answer": 3,
+          "explanation": "उभयनिष्ठ संख्या 4 से दक्षिणावर्त चलने पर: 4→6→2 और 4→5→1। अतः 6 के विपरीत 5 और 2 के विपरीत 1 होगा।",
+          "question_en": "Two positions of a dice are shown: Position 1 shows 2, 4, 6 and Position 2 shows 4, 5, 1 (clockwise from common face 4: 4→6→2 and 4→5→1). Which number is opposite to 6?",
+          "options_en": [
+            "3",
+            "1",
+            "2",
+            "5"
+          ],
+          "explanation_en": "Moving clockwise from 4: 4→6→2 and 4→5→1, so 6 is opposite to 5."
+        },
+        {
+          "id": "r27",
+          "topic": "Paper Folding & Punched Hole",
+          "difficulty": "Moderate",
+          "question": "एक वर्गाकार कागज को पहले ऊपर से नीचे की ओर आधा मोड़ा जाता है, और फिर बाएँ से दाएँ आधा मोड़ा जाता है। इसके बाद मुड़े हुए चौथाई हिस्से के बिल्कुल केंद्र में एक वृत्ताकार छेद किया जाता है। कागज को पूरा खोलने पर कितने वृत्ताकार छेद दिखाई देंगे?",
+          "options": [
+            "8",
+            "1",
+            "2",
+            "4"
+          ],
+          "answer": 3,
+          "explanation": "दो बार आधा मोड़ने पर कागज 4 परतों का हो जाता है। केंद्र में एक छेद करने पर खोलने पर चारों चतुर्थांशों में कुल 4 छेद दिखाई देंगे।",
+          "question_en": "A square sheet of paper is folded in half from top to bottom, and then folded in half from left to right. A circular hole is punched at the centre of the folded quarter. How many holes will appear when unfolded?",
+          "options_en": [
+            "8",
+            "1",
+            "2",
+            "4"
+          ],
+          "explanation_en": "Folding twice creates 4 layers; one hole in the centre produces 4 holes on unfolding."
+        },
+        {
+          "id": "r28",
+          "topic": "Non-Verbal / Figural Counting",
+          "difficulty": "Difficult",
+          "question": "एक 4×4 की वर्गाकार ग्रिड (जिसमें 16 छोटे 1×1 वर्ग हैं) में कुल कितने वर्ग (Squares) मौजूद हैं?",
+          "options": [
+            "16",
+            "32",
+            "30",
+            "25"
+          ],
+          "answer": 2,
+          "explanation": "4×4 ग्रिड में कुल वर्ग = 1² + 2² + 3² + 4² = 1 + 4 + 9 + 16 = 30।",
+          "question_en": "How many total squares are there in a 4×4 square grid (containing 16 unit 1×1 squares)?",
+          "options_en": [
+            "16",
+            "32",
+            "30",
+            "25"
+          ],
+          "explanation_en": "1² + 2² + 3² + 4² = 1 + 4 + 9 + 16 = 30."
+        },
+        {
+          "id": "r29",
+          "topic": "Emotional Intelligence",
+          "difficulty": "Moderate",
+          "question": "आप एक टीम के लीडर हैं और एक महत्वपूर्ण प्रोजेक्ट की डेडलाइन से ठीक पहले आपकी टीम के दो सदस्य आपस में व्यक्तिगत मतभेद के कारण बहस करने लगते हैं। एक भावनात्मक रूप से बुद्धिमान लीडर के रूप में आपका पहला कदम क्या होगा?",
+          "options": [
+            "उनकी बहस को अनदेखा कर देना",
+            "वरिष्ठ प्रबंधन से उनकी शिकायत करना",
+            "दोनों की बात अलग-अलग शांति से सुनकर मुद्दे को सुलझाना और टीम को लक्ष्य पर केंद्रित करना",
+            "दोनों को तुरंत प्रोजेक्ट से बाहर कर देना"
+          ],
+          "answer": 2,
+          "explanation": "भावनात्मक बुद्धिमत्ता (Emotional Intelligence) में सहानुभूति, सक्रिय श्रवण और रचनात्मक संघर्ष समाधान शामिल है।",
+          "question_en": "You are a team leader and two team members start arguing over personal differences right before an important project deadline. As an emotionally intelligent leader, what is your best first step?",
+          "options_en": [
+            "Ignore their argument completely",
+            "Complain about them to senior management",
+            "Listen to both calmly in private, resolve the conflict, and refocus the team on the goal",
+            "Remove both members from the project immediately"
+          ],
+          "explanation_en": "Emotional intelligence involves empathy, active listening, and constructive conflict resolution."
+        },
+        {
+          "id": "r30",
+          "topic": "Social Intelligence",
+          "difficulty": "Moderate",
+          "question": "एक सार्वजनिक कार्यालय में काम करते समय, एक बुजुर्ग नागरिक ऑनलाइन फॉर्म भरने की प्रक्रिया न समझ पाने के कारण परेशान हो रहे हैं। सामाजिक बुद्धिमत्ता के अनुसार सबसे उपयुक्त व्यवहार क्या होगा?",
+          "options": [
+            "विनम्रता से उनकी सहायता करना या उन्हें हेल्प-डेस्क तक मार्गदर्शन करना",
+            "उन पर ध्यान न देना क्योंकि यह आपका काम नहीं है",
+            "तेज आवाज में उन्हें कतार में इंतजार करने को कहना",
+            "उन्हें नियम पुस्तिका पढ़ने के लिए कहकर भेज देना"
+          ],
+          "answer": 0,
+          "explanation": "सामाजिक बुद्धिमत्ता और लोक सेवा नैतिकता सहानुभूति और विनम्र सहायता की अपेक्षा करती है।",
+          "question_en": "While working in a public office, an elderly citizen struggles to fill out an online form and looks distressed. What is the most appropriate socially intelligent response?",
+          "options_en": [
+            "Politely assist them or guide them to the help desk",
+            "Ignore them since it is not your duty",
+            "Shout at them to wait in the queue",
+            "Tell them to read the rulebook and leave"
+          ],
+          "explanation_en": "Social intelligence and public service ethics call for empathy and polite assistance."
+        }
+      ]
+    },
+    {
+      "id": "english",
+      "name": "English Language & Comprehension",
+      "timeMin": 40,
+      "questions": [
+        {
+          "id": "e1",
+          "topic": "Error Spotting",
+          "difficulty": "Moderate",
+          "question": "Identify the segment that contains a grammatical error:\nNeither the manager nor the employees (A) / was aware of (B) / the sudden policy change. (C) / No error (D)",
+          "options": [
+            "No error",
+            "was aware of",
+            "Neither the manager nor the employees",
+            "the sudden policy change"
+          ],
+          "answer": 1,
+          "explanation": "With 'Neither...nor', the verb agrees with the nearer subject ('the employees' – plural). Hence 'were aware of' should be used."
+        },
+        {
+          "id": "e2",
+          "topic": "Error Spotting",
+          "difficulty": "Difficult",
+          "question": "Identify the segment that contains a grammatical error:\nScarcely had the train left the station (A) / than it started (B) / raining heavily. (C) / No error (D)",
+          "options": [
+            "raining heavily",
+            "No error",
+            "Scarcely had the train left the station",
+            "than it started"
+          ],
+          "answer": 3,
+          "explanation": "'Scarcely' and 'Hardly' are followed by 'when' (or 'before'), not 'than'."
+        },
+        {
+          "id": "e3",
+          "topic": "Error Spotting",
+          "difficulty": "Moderate",
+          "question": "Identify the segment that contains a grammatical error:\nThe committee has submitted (A) / their final report (B) / to the ministry yesterday. (C) / No error (D)",
+          "options": [
+            "their final report",
+            "to the ministry yesterday",
+            "No error",
+            "The committee has submitted"
+          ],
+          "answer": 0,
+          "explanation": "Here 'committee' acts as a single unit (singular verb 'has'), so the singular pronoun 'its' should be used instead of 'their'."
+        },
+        {
+          "id": "e4",
+          "topic": "Error Spotting",
+          "difficulty": "Difficult",
+          "question": "Identify the segment that contains a grammatical error:\nOne of the most prominent scientists (A) / who have contributed to this field (B) / are retiring next month. (C) / No error (D)",
+          "options": [
+            "One of the most prominent scientists",
+            "who have contributed to this field",
+            "are retiring next month",
+            "No error"
+          ],
+          "answer": 2,
+          "explanation": "The main subject of the sentence is 'One' (singular), so the main verb must be singular ('is retiring'), not 'are retiring'."
+        },
+        {
+          "id": "e5",
+          "topic": "Error Spotting",
+          "difficulty": "Moderate",
+          "question": "Identify the segment that contains a grammatical error:\nIf I would have known (A) / about your arrival, (B) / I would have met you at the airport. (C) / No error (D)",
+          "options": [
+            "about your arrival",
+            "If I would have known",
+            "I would have met you at the airport",
+            "No error"
+          ],
+          "answer": 1,
+          "explanation": "In Type-3 conditionals, the 'if' clause takes Past Perfect ('If I had known'), not 'would have'."
+        },
+        {
+          "id": "e6",
+          "topic": "Sentence Improvement",
+          "difficulty": "Moderate",
+          "question": "Select the most appropriate option to substitute the bracketed segment:\nShe is looking forward (to meet) her old classmates at the reunion.",
+          "options": [
+            "to meeting",
+            "to have met",
+            "for meeting",
+            "No improvement"
+          ],
+          "answer": 0,
+          "explanation": "'Look forward to' is followed by a gerund (V-ing), so 'to meeting' is correct."
+        },
+        {
+          "id": "e7",
+          "topic": "Sentence Improvement",
+          "difficulty": "Difficult",
+          "question": "Select the most appropriate option to substitute the bracketed segment:\nNo sooner did the bell ring (when the students rushed) out of the classroom.",
+          "options": [
+            "then the students rushed",
+            "No improvement",
+            "than the students rush",
+            "than the students rushed"
+          ],
+          "answer": 3,
+          "explanation": "'No sooner' is always paired with 'than'."
+        },
+        {
+          "id": "e8",
+          "topic": "Sentence Improvement",
+          "difficulty": "Moderate",
+          "question": "Select the most appropriate option to substitute the bracketed segment:\nThe new regulations are much (more stricter) than the previous ones.",
+          "options": [
+            "most strictest",
+            "No improvement",
+            "more strict",
+            "stricter"
+          ],
+          "answer": 3,
+          "explanation": "Double comparatives ('more stricter') are incorrect; 'stricter' alone is sufficient."
+        },
+        {
+          "id": "e9",
+          "topic": "Sentence Improvement",
+          "difficulty": "Moderate",
+          "question": "Select the most appropriate option to substitute the bracketed segment:\nIt is high time we (start) preparing seriously for the Mains examination.",
+          "options": [
+            "started",
+            "have started",
+            "No improvement",
+            "will start"
+          ],
+          "answer": 0,
+          "explanation": "The phrase 'It is high time + subject' takes the simple past tense ('started')."
+        },
+        {
+          "id": "e10",
+          "topic": "Fill in the Blanks",
+          "difficulty": "Moderate",
+          "question": "The witness gave a ______ account of the accident, leaving no room for doubt.",
+          "options": [
+            "lucid",
+            "vague",
+            "dubious",
+            "trivial"
+          ],
+          "answer": 0,
+          "explanation": "'Lucid' means clear and easy to understand, matching 'leaving no room for doubt'."
+        },
+        {
+          "id": "e11",
+          "topic": "Fill in the Blanks",
+          "difficulty": "Moderate",
+          "question": "Despite facing severe criticism, the officer refused to ______ from his principled stand.",
+          "options": [
+            "comply",
+            "concur",
+            "adhere",
+            "budge"
+          ],
+          "answer": 3,
+          "explanation": "'Budge from' means to change one's opinion or position."
+        },
+        {
+          "id": "e12",
+          "topic": "Fill in the Blanks",
+          "difficulty": "Difficult",
+          "question": "The diplomat's ______ remarks helped defuse the escalating tension between the two nations.",
+          "options": [
+            "belligerent",
+            "acrimonious",
+            "inflammatory",
+            "conciliatory"
+          ],
+          "answer": 3,
+          "explanation": "'Conciliatory' means intended to pacify or placate."
+        },
+        {
+          "id": "e13",
+          "topic": "Fill in the Blanks",
+          "difficulty": "Moderate",
+          "question": "He was acquitted ______ all charges due to lack of corroborative evidence.",
+          "options": [
+            "by",
+            "of",
+            "from",
+            "with"
+          ],
+          "answer": 1,
+          "explanation": "The verb 'acquit' takes the preposition 'of' (acquitted of charges)."
+        },
+        {
+          "id": "e14",
+          "topic": "Synonyms",
+          "difficulty": "Moderate",
+          "question": "Select the most appropriate SYNONYM of the word: PRAGMATIC",
+          "options": [
+            "Reckless",
+            "Practical",
+            "Idealistic",
+            "Theoretical"
+          ],
+          "answer": 1,
+          "explanation": "'Pragmatic' means dealing with things sensibly and realistically ('Practical')."
+        },
+        {
+          "id": "e15",
+          "topic": "Synonyms",
+          "difficulty": "Difficult",
+          "question": "Select the most appropriate SYNONYM of the word: EPHEMERAL",
+          "options": [
+            "Transient",
+            "Perpetual",
+            "Enduring",
+            "Monumental"
+          ],
+          "answer": 0,
+          "explanation": "'Ephemeral' means lasting for a very short time ('Transient')."
+        },
+        {
+          "id": "e16",
+          "topic": "Synonyms",
+          "difficulty": "Moderate",
+          "question": "Select the most appropriate SYNONYM of the word: METICULOUS",
+          "options": [
+            "Negligent",
+            "Hasty",
+            "Careless",
+            "Scrupulous"
+          ],
+          "answer": 3,
+          "explanation": "'Meticulous' means showing great attention to detail ('Scrupulous')."
+        },
+        {
+          "id": "e17",
+          "topic": "Antonyms",
+          "difficulty": "Moderate",
+          "question": "Select the most appropriate ANTONYM of the word: MITIGATE",
+          "options": [
+            "Alleviate",
+            "Diminish",
+            "Aggravate",
+            "Appease"
+          ],
+          "answer": 2,
+          "explanation": "'Mitigate' means to make less severe; its opposite is 'Aggravate' (make worse)."
+        },
+        {
+          "id": "e18",
+          "topic": "Antonyms",
+          "difficulty": "Difficult",
+          "question": "Select the most appropriate ANTONYM of the word: LOQUACIOUS",
+          "options": [
+            "Garrulous",
+            "Reticent",
+            "Voluble",
+            "Verbose"
+          ],
+          "answer": 1,
+          "explanation": "'Loquacious' means talkative; its antonym is 'Reticent' (reserved/silent)."
+        },
+        {
+          "id": "e19",
+          "topic": "Antonyms",
+          "difficulty": "Moderate",
+          "question": "Select the most appropriate ANTONYM of the word: BENEVOLENT",
+          "options": [
+            "Malevolent",
+            "Generous",
+            "Compassionate",
+            "Altruistic"
+          ],
+          "answer": 0,
+          "explanation": "'Benevolent' means kind and well-meaning; its antonym is 'Malevolent'."
+        },
+        {
+          "id": "e20",
+          "topic": "One-Word Substitution",
+          "difficulty": "Moderate",
+          "question": "Select the option that can be used as a one-word substitute for:\n'A person who is indifferent to pleasure and pain'",
+          "options": [
+            "Cynic",
+            "Stoic",
+            "Epicure",
+            "Ascetic"
+          ],
+          "answer": 1,
+          "explanation": "A 'Stoic' endures pain or hardship without showing feelings or complaining."
+        },
+        {
+          "id": "e21",
+          "topic": "One-Word Substitution",
+          "difficulty": "Difficult",
+          "question": "Select the option that can be used as a one-word substitute for:\n'Government by a few powerful people'",
+          "options": [
+            "Plutocracy",
+            "Oligarchy",
+            "Autocracy",
+            "Theocracy"
+          ],
+          "answer": 1,
+          "explanation": "'Oligarchy' is a small group of people having control of a country."
+        },
+        {
+          "id": "e22",
+          "topic": "One-Word Substitution",
+          "difficulty": "Moderate",
+          "question": "Select the option that can be used as a one-word substitute for:\n'Incapable of being corrected'",
+          "options": [
+            "Infallible",
+            "Indelible",
+            "Inevitable",
+            "Incorrigible"
+          ],
+          "answer": 3,
+          "explanation": "'Incorrigible' means not able to be corrected, improved, or reformed."
+        },
+        {
+          "id": "e23",
+          "topic": "Idioms & Phrases",
+          "difficulty": "Moderate",
+          "question": "Select the most appropriate meaning of the idiom: 'To burn the midnight oil'",
+          "options": [
+            "To work or study late into the night",
+            "To cause a major dispute",
+            "To waste resources carelessly",
+            "To give up a task midway"
+          ],
+          "answer": 0,
+          "explanation": "'Burn the midnight oil' means to read or work late into the night."
+        },
+        {
+          "id": "e24",
+          "topic": "Idioms & Phrases",
+          "difficulty": "Moderate",
+          "question": "Select the most appropriate meaning of the idiom: 'A bolt from the blue'",
+          "options": [
+            "A complete and sudden surprise",
+            "A long-awaited reward",
+            "A minor inconvenience",
+            "An obvious outcome"
+          ],
+          "answer": 0,
+          "explanation": "'A bolt from the blue' refers to an unexpected and shocking event."
+        },
+        {
+          "id": "e25",
+          "topic": "Idioms & Phrases",
+          "difficulty": "Difficult",
+          "question": "Select the most appropriate meaning of the idiom: 'To bury the hatchet'",
+          "options": [
+            "To hide a dangerous weapon",
+            "To postpone a decision",
+            "To take revenge secretly",
+            "To make peace and end a quarrel"
+          ],
+          "answer": 3,
+          "explanation": "'Bury the hatchet' means to end a conflict and become friendly."
+        },
+        {
+          "id": "e26",
+          "topic": "Spelling Correction",
+          "difficulty": "Moderate",
+          "question": "Select the INCORRECTLY spelt word:",
+          "options": [
+            "Questionnaire",
+            "Accomodate",
+            "Bureaucracy",
+            "Conscientious"
+          ],
+          "answer": 1,
+          "explanation": "The correct spelling is 'Accommodate' (double 'c', double 'm')."
+        },
+        {
+          "id": "e27",
+          "topic": "Spelling Correction",
+          "difficulty": "Moderate",
+          "question": "Select the CORRECTLY spelt word:",
+          "options": [
+            "Surveilance",
+            "Survellance",
+            "Surveillance",
+            "Surveillence"
+          ],
+          "answer": 2,
+          "explanation": "'Surveillance' is the correct spelling."
+        },
+        {
+          "id": "e28",
+          "topic": "Active & Passive Voice",
+          "difficulty": "Moderate",
+          "question": "Select the correct PASSIVE form of the given sentence:\nThe engineers are inspecting the bridge today.",
+          "options": [
+            "The bridge is being inspected by the engineers today.",
+            "The bridge is inspected by the engineers today.",
+            "The bridge has been inspected by the engineers today.",
+            "The bridge was being inspected by the engineers today."
+          ],
+          "answer": 0,
+          "explanation": "Present Continuous active ('are inspecting') changes to 'is/are being + V3'."
+        },
+        {
+          "id": "e29",
+          "topic": "Active & Passive Voice",
+          "difficulty": "Difficult",
+          "question": "Select the correct PASSIVE form of the given sentence:\nWho taught you this complex theorem?",
+          "options": [
+            "By whom were you taught this complex theorem?",
+            "Who was taught this complex theorem by you?",
+            "By whom are you taught this complex theorem?",
+            "By whom was you taught this complex theorem?"
+          ],
+          "answer": 0,
+          "explanation": "'Who + V2 + object' changes to 'By whom + were/was + subject + V3'."
+        },
+        {
+          "id": "e30",
+          "topic": "Active & Passive Voice",
+          "difficulty": "Moderate",
+          "question": "Select the correct ACTIVE form of the given sentence:\nLet the confidential files be locked immediately.",
+          "options": [
+            "Lock the confidential files immediately.",
+            "Let them lock the confidential files immediately.",
+            "You should be locking the confidential files immediately.",
+            "The confidential files must lock immediately."
+          ],
+          "answer": 0,
+          "explanation": "Imperative passive 'Let + obj + be + V3' converts to 'V1 + obj'."
+        },
+        {
+          "id": "e31",
+          "topic": "Active & Passive Voice",
+          "difficulty": "Difficult",
+          "question": "Select the correct PASSIVE form of the given sentence:\nSomeone has stolen my wallet at the metro station.",
+          "options": [
+            "My wallet was stolen at the metro station.",
+            "My wallet is stolen at the metro station.",
+            "My wallet had been stolen at the metro station.",
+            "My wallet has been stolen at the metro station."
+          ],
+          "answer": 3,
+          "explanation": "Present Perfect active ('has stolen') converts to 'has been stolen' (vague agent 'someone' is omitted)."
+        },
+        {
+          "id": "e32",
+          "topic": "Direct & Indirect Speech",
+          "difficulty": "Moderate",
+          "question": "Select the correct INDIRECT form of the given sentence:\nThe teacher said to the students, \"The earth revolves around the sun.\"",
+          "options": [
+            "The teacher asked the students if the earth revolves around the sun.",
+            "The teacher told the students that the earth revolved around the sun.",
+            "The teacher said to the students that the earth is revolving around the sun.",
+            "The teacher told the students that the earth revolves around the sun."
+          ],
+          "answer": 3,
+          "explanation": "Universal truths do not change tense in indirect speech."
+        },
+        {
+          "id": "e33",
+          "topic": "Direct & Indirect Speech",
+          "difficulty": "Difficult",
+          "question": "Select the correct INDIRECT form of the given sentence:\nRohan said to me, \"Where did you buy this watch yesterday?\"",
+          "options": [
+            "Rohan asked me where I bought this watch the previous day.",
+            "Rohan asked me where I had bought that watch the previous day.",
+            "Rohan told me where I had bought that watch the previous day.",
+            "Rohan asked me where did I buy that watch yesterday."
+          ],
+          "answer": 1,
+          "explanation": "Simple past interrogative changes to Past Perfect assertive ('where I had bought'), 'this' → 'that', 'yesterday' → 'the previous day'."
+        },
+        {
+          "id": "e34",
+          "topic": "Direct & Indirect Speech",
+          "difficulty": "Moderate",
+          "question": "Select the correct INDIRECT form of the given sentence:\nThe captain said, \"Hurrah! We have won the championship.\"",
+          "options": [
+            "The captain said with joy that we have won the championship.",
+            "The captain exclaimed with sorrow that they had won the championship.",
+            "The captain exclaimed with joy that they had won the championship.",
+            "The captain exclaimed with joy that they won the championship."
+          ],
+          "answer": 2,
+          "explanation": "'Hurrah!' → 'exclaimed with joy', Present Perfect → Past Perfect."
+        },
+        {
+          "id": "e35",
+          "topic": "Direct & Indirect Speech",
+          "difficulty": "Moderate",
+          "question": "Select the correct DIRECT form of the given sentence:\nShe requested him to lend her his notes for a day.",
+          "options": [
+            "She asked him, \"Will you lend her your notes for a day?\"",
+            "She ordered him, \"Please lend me your notes for a day.\"",
+            "She said to him, \"Please lend me your notes for a day.\"",
+            "She said to him, \"Lend her my notes for a day.\""
+          ],
+          "answer": 2,
+          "explanation": "'Requested' corresponds to 'Please + V1' in direct imperative speech."
+        },
+        {
+          "id": "e36",
+          "topic": "Para Jumbles",
+          "difficulty": "Difficult",
+          "question": "Rearrange the parts in the correct sequence to form a meaningful paragraph:\nP. However, excessive screen time can disrupt sleep patterns.\nQ. Digital devices have made information instantly accessible.\nR. Therefore, experts recommend setting daily usage limits.\nS. This convenience has transformed both education and remote work.",
+          "options": [
+            "PQSR",
+            "QSPR",
+            "QPSR",
+            "SQPR"
+          ],
+          "answer": 1,
+          "explanation": "Q introduces digital devices → S ('This convenience') elaborates → P ('However') gives contrast → R ('Therefore') concludes."
+        },
+        {
+          "id": "e37",
+          "topic": "Para Jumbles",
+          "difficulty": "Moderate",
+          "question": "Rearrange the parts in the correct sequence:\nP. Eventually, it grew into a major trading hub.\nQ. The town was initially settled by a small group of artisans.\nR. Merchants from neighboring regions began visiting regularly.\nS. They were attracted by the fine pottery produced there.",
+          "options": [
+            "QSRP",
+            "QRSP",
+            "RQSP",
+            "PQRS"
+          ],
+          "answer": 1,
+          "explanation": "Q introduces the town → R introduces merchants → S explains why ('attracted by') → P concludes ('Eventually')."
+        },
+        {
+          "id": "e38",
+          "topic": "Para Jumbles",
+          "difficulty": "Difficult",
+          "question": "Rearrange the parts in the correct sequence:\nP. Consequently, soil fertility declines over successive harvests.\nQ. Intensive monoculture depletes essential nutrients from the soil.\nR. Crop rotation offers a sustainable alternative to restore balance.\nS. Farmers often rely on synthetic fertilizers to compensate.",
+          "options": [
+            "QPSR",
+            "QRSP",
+            "PQSR",
+            "SQPR"
+          ],
+          "answer": 0,
+          "explanation": "Q states the cause → P ('Consequently') states the effect → S states farmers' response → R offers the sustainable solution."
+        },
+        {
+          "id": "e39",
+          "topic": "Cloze Test",
+          "difficulty": "Moderate",
+          "question": "Cloze Passage (Q39–Q41): Artificial intelligence is rapidly (39) ______ the way modern industries operate. While automation improves efficiency, policymakers must (40) ______ that workers receive adequate reskilling so they are not left (41) ______ in the digital economy.\n\nSelect the most appropriate option for blank (39):",
+          "options": [
+            "halting",
+            "transforming",
+            "ignoring",
+            "declining"
+          ],
+          "answer": 1,
+          "explanation": "'Transforming' fits 'rapidly transforming the way modern industries operate'."
+        },
+        {
+          "id": "e40",
+          "topic": "Cloze Test",
+          "difficulty": "Moderate",
+          "question": "Cloze Passage (Q39–Q41): Artificial intelligence is rapidly (39) ______ the way modern industries operate. While automation improves efficiency, policymakers must (40) ______ that workers receive adequate reskilling so they are not left (41) ______ in the digital economy.\n\nSelect the most appropriate option for blank (40):",
+          "options": [
+            "neglect",
+            "deny",
+            "avoid",
+            "ensure"
+          ],
+          "answer": 3,
+          "explanation": "Policymakers must 'ensure' that workers receive adequate reskilling."
+        },
+        {
+          "id": "e41",
+          "topic": "Cloze Test",
+          "difficulty": "Moderate",
+          "question": "Cloze Passage (Q39–Q41): Artificial intelligence is rapidly (39) ______ the way modern industries operate. While automation improves efficiency, policymakers must (40) ______ that workers receive adequate reskilling so they are not left (41) ______ in the digital economy.\n\nSelect the most appropriate option for blank (41):",
+          "options": [
+            "ahead",
+            "above",
+            "behind",
+            "within"
+          ],
+          "answer": 2,
+          "explanation": "'Left behind' is the standard idiomatic collocation."
+        },
+        {
+          "id": "e42",
+          "topic": "Reading Comprehension",
+          "difficulty": "Moderate",
+          "question": "Reading Comprehension (Q42–Q45): Urban green spaces, such as public parks and tree-lined avenues, play a vital role in mitigating the urban heat island effect. Studies show that neighborhoods with dense canopy cover record summer temperatures up to 3°C lower than concrete-dominated zones. Beyond cooling, these spaces foster mental well-being, reduce stress hormones, and encourage community interaction. However, rapid real-estate expansion often threatens these ecological assets unless municipal authorities enforce strict zoning laws.\n\nAccording to the passage, what is the primary ecological benefit of dense canopy cover in cities?",
+          "options": [
+            "It replaces the need for municipal zoning laws.",
+            "It completely eliminates real-estate expansion.",
+            "It lowers summer temperatures by up to 3°C compared to concrete zones.",
+            "It increases concrete density in neighborhoods."
+          ],
+          "answer": 2,
+          "explanation": "The passage explicitly states that dense canopy cover records summer temperatures up to 3°C lower than concrete-dominated zones."
+        },
+        {
+          "id": "e43",
+          "topic": "Reading Comprehension",
+          "difficulty": "Moderate",
+          "question": "Reading Comprehension (Q42–Q45): Urban green spaces, such as public parks and tree-lined avenues, play a vital role in mitigating the urban heat island effect. Studies show that neighborhoods with dense canopy cover record summer temperatures up to 3°C lower than concrete-dominated zones. Beyond cooling, these spaces foster mental well-being, reduce stress hormones, and encourage community interaction. However, rapid real-estate expansion often threatens these ecological assets unless municipal authorities enforce strict zoning laws.\n\nWhich of the following is NOT mentioned as a benefit of urban green spaces?",
+          "options": [
+            "Encouraging community interaction",
+            "Increasing industrial output",
+            "Fostering mental well-being",
+            "Reducing stress hormones"
+          ],
+          "answer": 1,
+          "explanation": "Mental well-being, reducing stress hormones, and community interaction are mentioned; industrial output is not."
+        },
+        {
+          "id": "e44",
+          "topic": "Reading Comprehension",
+          "difficulty": "Moderate",
+          "question": "Reading Comprehension (Q42–Q45): Urban green spaces, such as public parks and tree-lined avenues, play a vital role in mitigating the urban heat island effect. Studies show that neighborhoods with dense canopy cover record summer temperatures up to 3°C lower than concrete-dominated zones. Beyond cooling, these spaces foster mental well-being, reduce stress hormones, and encourage community interaction. However, rapid real-estate expansion often threatens these ecological assets unless municipal authorities enforce strict zoning laws.\n\nWhat threatens urban green spaces according to the author?",
+          "options": [
+            "Rapid real-estate expansion",
+            "Lower summer temperatures",
+            "Excessive community interaction",
+            "Strict municipal zoning laws"
+          ],
+          "answer": 0,
+          "explanation": "The passage states: 'rapid real-estate expansion often threatens these ecological assets'."
+        },
+        {
+          "id": "e45",
+          "topic": "Reading Comprehension",
+          "difficulty": "Difficult",
+          "question": "Reading Comprehension (Q42–Q45): Urban green spaces, such as public parks and tree-lined avenues, play a vital role in mitigating the urban heat island effect. Studies show that neighborhoods with dense canopy cover record summer temperatures up to 3°C lower than concrete-dominated zones. Beyond cooling, these spaces foster mental well-being, reduce stress hormones, and encourage community interaction. However, rapid real-estate expansion often threatens these ecological assets unless municipal authorities enforce strict zoning laws.\n\nWhat is the tone of the passage?",
+          "options": [
+            "Sarcastic and dismissive",
+            "Pessimistic and hopeless",
+            "Humorous and casual",
+            "Informative and cautionary"
+          ],
+          "answer": 3,
+          "explanation": "The passage informs about benefits of green spaces and cautions about protecting them through zoning laws."
+        }
+      ]
+    },
+    {
+      "id": "ga",
+      "name": "General Awareness",
+      "timeMin": 20,
+      "questions": [
+        {
+          "id": "g1",
+          "topic": "History (Ancient)",
+          "difficulty": "Moderate",
+          "question": "निम्नलिखित में से किस शिलालेख में अशोक ने 'धम्म महामात्र' की नियुक्ति का उल्लेख किया है?",
+          "options": [
+            "तेरहवाँ प्रमुख शिलालेख",
+            "तीसरा प्रमुख शिलालेख",
+            "सातवाँ प्रमुख शिलालेख",
+            "पाँचवाँ प्रमुख शिलालेख"
+          ],
+          "answer": 3,
+          "explanation": "सम्राट अशोक ने अपने पाँचवें प्रमुख शिलालेख में धम्म महामात्रों की नियुक्ति का उल्लेख किया है।",
+          "question_en": "In which rock edict did Ashoka mention the appointment of 'Dhamma Mahamattas'?",
+          "options_en": [
+            "Thirteenth Major Rock Edict",
+            "Third Major Rock Edict",
+            "Seventh Major Rock Edict",
+            "Fifth Major Rock Edict"
+          ],
+          "explanation_en": "Ashoka mentioned the appointment of Dhamma Mahamattas in his Fifth Major Rock Edict."
+        },
+        {
+          "id": "g2",
+          "topic": "History (Medieval)",
+          "difficulty": "Difficult",
+          "question": "दिल्ली सल्तनत के किस शासक ने 'दीवान-ए-कोही' (कृषि विभाग) की स्थापना की थी?",
+          "options": [
+            "मुहम्मद बिन तुगलक",
+            "गयासुद्दीन बलबन",
+            "अलाउद्दीन खिलजी",
+            "फिरोज शाह तुगलक"
+          ],
+          "answer": 0,
+          "explanation": "मुहम्मद बिन तुगलक ने कृषि के विस्तार और सुधार हेतु 'दीवान-ए-अमीर-ए-कोही' विभाग की स्थापना की थी।",
+          "question_en": "Which ruler of the Delhi Sultanate established the 'Diwan-i-Kohi' (Department of Agriculture)?",
+          "options_en": [
+            "Muhammad bin Tughlaq",
+            "Ghiyasuddin Balban",
+            "Alauddin Khilji",
+            "Firoz Shah Tughlaq"
+          ],
+          "explanation_en": "Muhammad bin Tughlaq established Diwan-i-Amir-i-Kohi for agricultural improvement."
+        },
+        {
+          "id": "g3",
+          "topic": "History (Modern)",
+          "difficulty": "Moderate",
+          "question": "1929 के भारतीय राष्ट्रीय कांग्रेस के लाहौर अधिवेशन की अध्यक्षता किसने की थी, जिसमें 'पूर्ण स्वराज' का प्रस्ताव पारित हुआ था?",
+          "options": [
+            "सरदार वल्लभभाई पटेल",
+            "जवाहरलाल नेहरू",
+            "मोतीलाल नेहरू",
+            "सुभाष चंद्र बोस"
+          ],
+          "answer": 1,
+          "explanation": "दिसंबर 1929 के लाहौर अधिवेशन की अध्यक्षता जवाहरलाल नेहरू ने की थी।",
+          "question_en": "Who presided over the 1929 Lahore Session of the Indian National Congress where the 'Purna Swaraj' resolution was passed?",
+          "options_en": [
+            "Sardar Vallabhbhai Patel",
+            "Jawaharlal Nehru",
+            "Motilal Nehru",
+            "Subhas Chandra Bose"
+          ],
+          "explanation_en": "Jawaharlal Nehru presided over the December 1929 Lahore Session."
+        },
+        {
+          "id": "g4",
+          "topic": "History (Modern)",
+          "difficulty": "Difficult",
+          "question": "'सत्यशोधक समाज' की स्थापना 1873 में महाराष्ट्र में किसके द्वारा की गई थी?",
+          "options": [
+            "बी.आर. अंबेडकर",
+            "ज्योतिबा फुले",
+            "महादेव गोविंद रानाडे",
+            "गोपाल कृष्ण गोखले"
+          ],
+          "answer": 1,
+          "explanation": "ज्योतिबा फुले ने 1873 में पुणे में सत्यशोधक समाज की स्थापना की थी।",
+          "question_en": "Who founded the 'Satyashodhak Samaj' in Maharashtra in 1873?",
+          "options_en": [
+            "B.R. Ambedkar",
+            "Jyotiba Phule",
+            "Mahadev Govind Ranade",
+            "Gopal Krishna Gokhale"
+          ],
+          "explanation_en": "Jyotiba Phule founded Satyashodhak Samaj in Pune in 1873."
+        },
+        {
+          "id": "g5",
+          "topic": "Polity",
+          "difficulty": "Moderate",
+          "question": "भारतीय संविधान के किस अनुच्छेद के अंतर्गत राष्ट्रपति को 'अध्यादेश' (Ordinance) जारी करने की शक्ति प्राप्त है?",
+          "options": [
+            "अनुच्छेद 72",
+            "अनुच्छेद 123",
+            "अनुच्छेद 143",
+            "अनुच्छेद 213"
+          ],
+          "answer": 1,
+          "explanation": "अनुच्छेद 123 राष्ट्रपति को और अनुच्छेद 213 राज्यपाल को अध्यादेश जारी करने की शक्ति देता है।",
+          "question_en": "Under which Article of the Indian Constitution is the President empowered to promulgate an 'Ordinance'?",
+          "options_en": [
+            "Article 72",
+            "Article 123",
+            "Article 143",
+            "Article 213"
+          ],
+          "explanation_en": "Article 123 empowers the President (and Article 213 the Governor) to issue ordinances."
+        },
+        {
+          "id": "g6",
+          "topic": "Polity",
+          "difficulty": "Difficult",
+          "question": "निम्नलिखित में से किस संविधान संशोधन अधिनियम द्वारा 'मौलिक कर्तव्यों' (Fundamental Duties) को भारतीय संविधान में जोड़ा गया था?",
+          "options": [
+            "44वाँ संशोधन (1978)",
+            "52वाँ संशोधन (1985)",
+            "42वाँ संशोधन (1976)",
+            "86वाँ संशोधन (2002)"
+          ],
+          "answer": 2,
+          "explanation": "सरदार स्वर्ण सिंह समिति की सिफारिश पर 42वें संविधान संशोधन 1976 द्वारा भाग IV-A (अनुच्छेद 51A) जोड़ा गया।",
+          "question_en": "By which Constitutional Amendment Act were 'Fundamental Duties' added to the Indian Constitution?",
+          "options_en": [
+            "44th Amendment (1978)",
+            "52nd Amendment (1985)",
+            "42nd Amendment (1976)",
+            "86th Amendment (2002)"
+          ],
+          "explanation_en": "The 42nd Amendment (1976) added Part IV-A (Article 51A) on the Swaran Singh Committee's recommendation."
+        },
+        {
+          "id": "g7",
+          "topic": "Polity",
+          "difficulty": "Moderate",
+          "question": "भारत के नियंत्रक एवं महालेखा परीक्षक (CAG) की नियुक्ति किसके द्वारा की जाती है?",
+          "options": [
+            "संसद की लोक लेखा समिति",
+            "प्रधानमंत्री",
+            "वित्त मंत्री",
+            "भारत के राष्ट्रपति"
+          ],
+          "answer": 3,
+          "explanation": "अनुच्छेद 148 के तहत CAG की नियुक्ति भारत के राष्ट्रपति द्वारा की जाती है।",
+          "question_en": "Who appoints the Comptroller and Auditor General (CAG) of India?",
+          "options_en": [
+            "Public Accounts Committee",
+            "Prime Minister",
+            "Finance Minister",
+            "President of India"
+          ],
+          "explanation_en": "Under Article 148, the CAG is appointed by the President of India."
+        },
+        {
+          "id": "g8",
+          "topic": "Polity",
+          "difficulty": "Difficult",
+          "question": "अंतर-राज्यीय परिषद (Inter-State Council) के गठन का प्रावधान भारतीय संविधान के किस अनुच्छेद में है?",
+          "options": [
+            "अनुच्छेद 263",
+            "अनुच्छेद 280",
+            "अनुच्छेद 262",
+            "अनुच्छेद 312"
+          ],
+          "answer": 0,
+          "explanation": "अनुच्छेद 263 केंद्र और राज्यों के बीच समन्वय के लिए अंतर-राज्यीय परिषद का प्रावधान करता है।",
+          "question_en": "Which Article of the Indian Constitution provides for the establishment of an Inter-State Council?",
+          "options_en": [
+            "Article 263",
+            "Article 280",
+            "Article 262",
+            "Article 312"
+          ],
+          "explanation_en": "Article 263 provides for an Inter-State Council to coordinate between Centre and States."
+        },
+        {
+          "id": "g9",
+          "topic": "Geography (India)",
+          "difficulty": "Moderate",
+          "question": "निम्नलिखित में से कौन-सी नदी 'नर्मदा' और 'तापी' की तरह पश्चिम की ओर बहती हुई अरब सागर में गिरती है?",
+          "options": [
+            "महानदी",
+            "माही",
+            "कावेरी",
+            "गोदावरी"
+          ],
+          "answer": 1,
+          "explanation": "माही नदी पश्चिम की ओर बहकर खंभात की खाड़ी (अरब सागर) में गिरती है और कर्क रेखा को दो बार काटती है।",
+          "question_en": "Which of the following rivers flows westward like Narmada and Tapi into the Arabian Sea?",
+          "options_en": [
+            "Mahanadi",
+            "Mahi",
+            "Kaveri",
+            "Godavari"
+          ],
+          "explanation_en": "The Mahi river flows westward into the Gulf of Khambhat (Arabian Sea) and crosses the Tropic of Cancer twice."
+        },
+        {
+          "id": "g10",
+          "topic": "Geography (India)",
+          "difficulty": "Difficult",
+          "question": "'काराकोरम', 'लद्दाख' और 'जास्कर' पर्वत श्रेणियाँ हिमालय के किस भाग के अंतर्गत आती हैं?",
+          "options": [
+            "शिवालिक श्रेणी",
+            "पूर्वांचल पहाड़ियाँ",
+            "लघु हिमालय",
+            "ट्रांस-हिमालय (Trans-Himalayas)"
+          ],
+          "answer": 3,
+          "explanation": "काराकोरम, लद्दाख और जास्कर श्रेणियाँ ट्रांस-हिमालय क्षेत्र का हिस्सा हैं।",
+          "question_en": "The Karakoram, Ladakh, and Zanskar mountain ranges belong to which division of the Himalayas?",
+          "options_en": [
+            "Shiwalik Range",
+            "Purvanchal Hills",
+            "Lesser Himalayas",
+            "Trans-Himalayas"
+          ],
+          "explanation_en": "Karakoram, Ladakh, and Zanskar ranges form part of the Trans-Himalayas."
+        },
+        {
+          "id": "g11",
+          "topic": "Geography (World)",
+          "difficulty": "Moderate",
+          "question": "वायुमंडल की किस परत में ओजोन (O₃) गैस की सर्वाधिक सांद्रता पाई जाती है?",
+          "options": [
+            "समताप मंडल (Stratosphere)",
+            "आयन मंडल (Ionosphere)",
+            "मध्य मंडल (Mesosphere)",
+            "क्षोभ मंडल (Troposphere)"
+          ],
+          "answer": 0,
+          "explanation": "ओजोन परत मुख्यतः समताप मंडल (Stratosphere) में लगभग 15–35 किमी की ऊँचाई पर पाई जाती है।",
+          "question_en": "In which layer of the atmosphere is the highest concentration of Ozone (O₃) found?",
+          "options_en": [
+            "Stratosphere",
+            "Ionosphere",
+            "Mesosphere",
+            "Troposphere"
+          ],
+          "explanation_en": "The ozone layer lies mainly in the Stratosphere (15–35 km altitude)."
+        },
+        {
+          "id": "g12",
+          "topic": "Geography (India)",
+          "difficulty": "Moderate",
+          "question": "भारत में 'काली मिट्टी' (Black Soil / Regur) मुख्य रूप से किस फसल की खेती के लिए सर्वाधिक उपयुक्त मानी जाती है?",
+          "options": [
+            "कपास",
+            "केसर",
+            "चाय",
+            "जूट"
+          ],
+          "answer": 0,
+          "explanation": "रेगुर या काली मिट्टी में नमी धारण करने की उच्च क्षमता होती है और यह कपास की खेती के लिए सर्वोत्तम है।",
+          "question_en": "Black Soil (Regur) in India is considered most suitable for the cultivation of which crop?",
+          "options_en": [
+            "Cotton",
+            "Saffron",
+            "Tea",
+            "Jute"
+          ],
+          "explanation_en": "Black/Regur soil retains moisture well and is ideal for cotton cultivation."
+        },
+        {
+          "id": "g13",
+          "topic": "Economy",
+          "difficulty": "Moderate",
+          "question": "भारतीय रिज़र्व बैंक (RBI) द्वारा 'रेपो दर' (Repo Rate) में वृद्धि करने का तात्कालिक प्रभाव अर्थव्यवस्था पर क्या पड़ता है?",
+          "options": [
+            "बैंक जमा पर ब्याज दरें शून्य हो जाती हैं",
+            "राजकोषीय घाटा स्वतः समाप्त हो जाता है",
+            "बाजार में मुद्रा आपूर्ति तेजी से बढ़ती है",
+            "बाजार में तरलता (Liquidity) कम होती है और ऋण महँगे होते हैं"
+          ],
+          "answer": 3,
+          "explanation": "रेपो दर बढ़ने से वाणिज्यिक बैंकों के लिए RBI से उधार लेना महँगा हो जाता है, जिससे तरलता घटती है और मुद्रास्फीति नियंत्रित होती है।",
+          "question_en": "What is the immediate effect on the economy when the RBI increases the 'Repo Rate'?",
+          "options_en": [
+            "Bank deposit rates fall to zero",
+            "Fiscal deficit ends automatically",
+            "Money supply increases rapidly",
+            "Market liquidity decreases and loans become costlier"
+          ],
+          "explanation_en": "Higher Repo Rate makes borrowing costlier for banks, reducing liquidity and curbing inflation."
+        },
+        {
+          "id": "g14",
+          "topic": "Economy",
+          "difficulty": "Difficult",
+          "question": "'गिनी गुणांक' (Gini Coefficient) का उपयोग निम्नलिखित में से किसे मापने के लिए किया जाता है?",
+          "options": [
+            "बेरोजगारी स्तर",
+            "सकल घरेलू उत्पाद की वृद्धि दर",
+            "आय या धन की असमानता",
+            "मुद्रास्फीति की दर"
+          ],
+          "answer": 2,
+          "explanation": "गिनी गुणांक (0 से 1 के बीच) किसी देश में आय या संपत्ति के वितरण की असमानता को मापता है।",
+          "question_en": "What is the 'Gini Coefficient' used to measure?",
+          "options_en": [
+            "Unemployment level",
+            "GDP growth rate",
+            "Income or wealth inequality",
+            "Rate of inflation"
+          ],
+          "explanation_en": "The Gini Coefficient (0 to 1) measures income or wealth inequality in a country."
+        },
+        {
+          "id": "g15",
+          "topic": "Economy",
+          "difficulty": "Moderate",
+          "question": "भारत में वस्तु एवं सेवा कर (GST) किस संविधान संशोधन अधिनियम द्वारा लागू किया गया था?",
+          "options": [
+            "101वाँ संशोधन अधिनियम",
+            "99वाँ संशोधन अधिनियम",
+            "102वाँ संशोधन अधिनियम",
+            "100वाँ संशोधन अधिनियम"
+          ],
+          "answer": 0,
+          "explanation": "101वें संविधान संशोधन अधिनियम, 2016 द्वारा भारत में 1 जुलाई 2017 से GST लागू किया गया।",
+          "question_en": "By which Constitutional Amendment Act was Goods and Services Tax (GST) introduced in India?",
+          "options_en": [
+            "101st Amendment Act",
+            "99th Amendment Act",
+            "102nd Amendment Act",
+            "100th Amendment Act"
+          ],
+          "explanation_en": "The 101st Constitutional Amendment Act, 2016 introduced GST from 1 July 2017."
+        },
+        {
+          "id": "g16",
+          "topic": "Science (Physics)",
+          "difficulty": "Moderate",
+          "question": "निकट दृष्टि दोष (Myopia) के निवारण के लिए किस प्रकार के लेंस का उपयोग किया जाता है?",
+          "options": [
+            "द्विफोकसी लेंस",
+            "उत्तल लेंस (Convex Lens)",
+            "बेलनाकार लेंस",
+            "अवतल लेंस (Concave Lens)"
+          ],
+          "answer": 3,
+          "explanation": "मायोपिया (निकट दृष्टि दोष) को ठीक करने के लिए अपसारी अर्थात अवतल लेंस का प्रयोग किया जाता है।",
+          "question_en": "Which type of lens is used to correct Myopia (nearsightedness)?",
+          "options_en": [
+            "Bifocal Lens",
+            "Convex Lens",
+            "Cylindrical Lens",
+            "Concave Lens"
+          ],
+          "explanation_en": "A diverging (Concave) lens is used to correct Myopia."
+        },
+        {
+          "id": "g17",
+          "topic": "Science (Physics)",
+          "difficulty": "Moderate",
+          "question": "विद्युत प्रतिरोध (Electrical Resistance) का SI मात्रक क्या है?",
+          "options": [
+            "ओम (Ohm)",
+            "वाट (Watt)",
+            "एम्पियर (Ampere)",
+            "वोल्ट (Volt)"
+          ],
+          "answer": 0,
+          "explanation": "प्रतिरोध का SI मात्रक ओम (Ω) है।",
+          "question_en": "What is the SI unit of Electrical Resistance?",
+          "options_en": [
+            "Ohm",
+            "Watt",
+            "Ampere",
+            "Volt"
+          ],
+          "explanation_en": "The SI unit of electrical resistance is Ohm (Ω)."
+        },
+        {
+          "id": "g18",
+          "topic": "Science (Chemistry)",
+          "difficulty": "Moderate",
+          "question": "निम्नलिखित में से किसे 'बेकिंग सोडा' (Baking Soda) का रासायनिक नाम कहा जाता है?",
+          "options": [
+            "कैल्शियम ऑक्सीक्लोराइड",
+            "सोडियम हाइड्रॉक्साइड",
+            "सोडियम बाइकार्बोनेट (NaHCO₃)",
+            "सोडियम कार्बोनेट (Na₂CO₃)"
+          ],
+          "answer": 2,
+          "explanation": "बेकिंग सोडा का रासायनिक नाम सोडियम बाइकार्बोनेट या सोडियम हाइड्रोजन कार्बोनेट (NaHCO₃) है।",
+          "question_en": "What is the chemical name of 'Baking Soda'?",
+          "options_en": [
+            "Calcium Oxychloride",
+            "Sodium Hydroxide",
+            "Sodium Bicarbonate (NaHCO₃)",
+            "Sodium Carbonate (Na₂CO₃)"
+          ],
+          "explanation_en": "Baking soda is Sodium Bicarbonate (NaHCO₃)."
+        },
+        {
+          "id": "g19",
+          "topic": "Science (Chemistry)",
+          "difficulty": "Difficult",
+          "question": "पीतल (Brass) निम्नलिखित में से किन दो धातुओं की मिश्रधातु (Alloy) है?",
+          "options": [
+            "लोहा और निकेल (Fe + Ni)",
+            "ताँबा और जस्ता (Cu + Zn)",
+            "सीसा और टिन (Pb + Sn)",
+            "ताँबा और टिन (Cu + Sn)"
+          ],
+          "answer": 1,
+          "explanation": "पीतल ताँबा (Copper) और जस्ता (Zinc) की मिश्रधातु है, जबकि काँसा (Bronze) ताँबा और टिन से बनता है।",
+          "question_en": "Brass is an alloy of which two metals?",
+          "options_en": [
+            "Iron and Nickel (Fe + Ni)",
+            "Copper and Zinc (Cu + Zn)",
+            "Lead and Tin (Pb + Sn)",
+            "Copper and Tin (Cu + Sn)"
+          ],
+          "explanation_en": "Brass is an alloy of Copper and Zinc, whereas Bronze is Copper and Tin."
+        },
+        {
+          "id": "g20",
+          "topic": "Science (Biology)",
+          "difficulty": "Moderate",
+          "question": "मानव शरीर में 'इंसुलिन' हार्मोन का स्राव किस अंग की कोशिकाओं द्वारा होता है?",
+          "options": [
+            "अधिवृक्क ग्रंथि (Adrenal)",
+            "अग्न्याशय (Pancreas) की बीटा कोशिकाएँ",
+            "थायरॉयड ग्रंथि",
+            "यकृत (Liver)"
+          ],
+          "answer": 1,
+          "explanation": "अग्न्याशय के लैंगरहैंस द्वीपों की बीटा कोशिकाएँ इंसुलिन का स्राव करती हैं, जो रक्त शर्करा को नियंत्रित करता है।",
+          "question_en": "Which organ's cells secrete the hormone 'Insulin' in the human body?",
+          "options_en": [
+            "Adrenal gland",
+            "Beta cells of the Pancreas",
+            "Thyroid gland",
+            "Liver"
+          ],
+          "explanation_en": "Beta cells of the Islets of Langerhans in the pancreas secrete insulin."
+        },
+        {
+          "id": "g21",
+          "topic": "Science (Biology)",
+          "difficulty": "Moderate",
+          "question": "विटामिन B12 (साइनोकोबालामिन) में कौन-सा धातु आयन पाया जाता है?",
+          "options": [
+            "लोहा (Iron)",
+            "मैग्नीशियम (Magnesium)",
+            "जिंक (Zinc)",
+            "कोबाल्ट (Cobalt)"
+          ],
+          "answer": 3,
+          "explanation": "विटामिन B12 में कोबाल्ट धातु उपस्थित होती है।",
+          "question_en": "Which metal ion is present in Vitamin B12 (Cyanocobalamin)?",
+          "options_en": [
+            "Iron",
+            "Magnesium",
+            "Zinc",
+            "Cobalt"
+          ],
+          "explanation_en": "Vitamin B12 contains the Cobalt metal ion."
+        },
+        {
+          "id": "g22",
+          "topic": "Static GK (Art & Culture)",
+          "difficulty": "Moderate",
+          "question": "'सत्रिया' (Sattriya) किस भारतीय राज्य का शास्त्रीय नृत्य है?",
+          "options": [
+            "केरल",
+            "ओडिशा",
+            "मणिपुर",
+            "असम"
+          ],
+          "answer": 3,
+          "explanation": "सत्रिया असम का प्रमुख शास्त्रीय नृत्य है, जिसे 15वीं शताब्दी में श्रीमंत शंकरदेव ने विकसित किया था।",
+          "question_en": "'Sattriya' is the classical dance form of which Indian state?",
+          "options_en": [
+            "Kerala",
+            "Odisha",
+            "Manipur",
+            "Assam"
+          ],
+          "explanation_en": "Sattriya is a classical dance form of Assam developed by Srimanta Sankardev."
+        },
+        {
+          "id": "g23",
+          "topic": "Static GK (Environment)",
+          "difficulty": "Moderate",
+          "question": "भारत का पहला राष्ट्रीय उद्यान 'जिम कॉर्बेट राष्ट्रीय उद्यान' (मूल नाम हैली नेशनल पार्क) किस राज्य में स्थित है?",
+          "options": [
+            "राजस्थान",
+            "मध्य प्रदेश",
+            "उत्तराखंड",
+            "असम"
+          ],
+          "answer": 2,
+          "explanation": "1936 में स्थापित जिम कॉर्बेट राष्ट्रीय उद्यान उत्तराखंड के नैनीताल जिले में स्थित है।",
+          "question_en": "In which state is India's first national park, Jim Corbett National Park (formerly Hailey National Park), located?",
+          "options_en": [
+            "Rajasthan",
+            "Madhya Pradesh",
+            "Uttarakhand",
+            "Assam"
+          ],
+          "explanation_en": "Established in 1936, Jim Corbett National Park is in Nainital district, Uttarakhand."
+        },
+        {
+          "id": "g24",
+          "topic": "Static GK (International)",
+          "difficulty": "Moderate",
+          "question": "अंतर्राष्ट्रीय न्यायालय (ICJ) का मुख्यालय कहाँ स्थित है?",
+          "options": [
+            "हेग (नीदरलैंड)",
+            "वियना (ऑस्ट्रिया)",
+            "जिनेवा (स्विट्जरलैंड)",
+            "पेरिस (फ्रांस)"
+          ],
+          "answer": 0,
+          "explanation": "अंतर्राष्ट्रीय न्यायालय (ICJ) का मुख्यालय पीस पैलेस, हेग (नीदरलैंड) में है।",
+          "question_en": "Where is the headquarters of the International Court of Justice (ICJ) located?",
+          "options_en": [
+            "The Hague (Netherlands)",
+            "Vienna (Austria)",
+            "Geneva (Switzerland)",
+            "Paris (France)"
+          ],
+          "explanation_en": "The ICJ is headquartered at the Peace Palace in The Hague, Netherlands."
+        },
+        {
+          "id": "g25",
+          "topic": "Current Affairs & Polity",
+          "difficulty": "Moderate",
+          "question": "भारत के 16वें वित्त आयोग (16th Finance Commission) के अध्यक्ष कौन नियुक्त किए गए हैं?",
+          "options": [
+            "वाई.वी. रेड्डी",
+            "एन.के. सिंह",
+            "डॉ. अरविंद पनगढ़िया",
+            "रघुराम राजन"
+          ],
+          "answer": 2,
+          "explanation": "नीति आयोग के पूर्व उपाध्यक्ष डॉ. अरविंद पनगढ़िया को 16वें वित्त आयोग का अध्यक्ष नियुक्त किया गया है।",
+          "question_en": "Who has been appointed as the Chairman of the 16th Finance Commission of India?",
+          "options_en": [
+            "Y.V. Reddy",
+            "N.K. Singh",
+            "Dr. Arvind Panagariya",
+            "Raghuram Rajan"
+          ],
+          "explanation_en": "Former NITI Aayog Vice-Chairman Dr. Arvind Panagariya was appointed Chairman of the 16th Finance Commission."
+        }
+      ]
+    },
+    {
+      "id": "computer",
+      "name": "Computer Knowledge",
+      "timeMin": 15,
+      "questions": [
+        {
+          "id": "c1",
+          "topic": "Computer Architecture",
+          "difficulty": "Moderate",
+          "question": "CPU के भीतर वह कौन-सी उच्च गति वाली मेमोरी होती है जो वर्तमान में निष्पादित (Execute) हो रहे निर्देशों और डेटा को अस्थायी रूप से रखती है?",
+          "options": [
+            "हार्ड डिस्क (HDD)",
+            "रोम (ROM)",
+            "रजिस्टर (Register)",
+            "ऑप्टिकल डिस्क"
+          ],
+          "answer": 2,
+          "explanation": "रजिस्टर CPU के अंदर स्थित सबसे तेज मेमोरी होती है।",
+          "question_en": "Which high-speed memory inside the CPU temporarily holds instructions and data currently being executed?",
+          "options_en": [
+            "Hard Disk (HDD)",
+            "ROM",
+            "Register",
+            "Optical Disc"
+          ],
+          "explanation_en": "Registers are the fastest memory located directly inside the CPU."
+        },
+        {
+          "id": "c2",
+          "topic": "Memory",
+          "difficulty": "Moderate",
+          "question": "निम्नलिखित में से कौन-सी एक गैर-वाष्पशील (Non-volatile) मेमोरी है, जिसका डेटा बिजली बंद होने पर भी नष्ट नहीं होता?",
+          "options": [
+            "SRAM",
+            "DRAM",
+            "EEPROM",
+            "Cache Memory"
+          ],
+          "answer": 2,
+          "explanation": "ROM के प्रकार (जैसे EEPROM, Flash) Non-volatile होते हैं, जबकि RAM और Cache Volatile होते हैं।",
+          "question_en": "Which of the following is a non-volatile memory whose data is retained even when power is turned off?",
+          "options_en": [
+            "SRAM",
+            "DRAM",
+            "EEPROM",
+            "Cache Memory"
+          ],
+          "explanation_en": "ROM types (such as EEPROM and Flash) are non-volatile; RAM and Cache are volatile."
+        },
+        {
+          "id": "c3",
+          "topic": "Memory Units",
+          "difficulty": "Moderate",
+          "question": "1 टेराबाइट (TB) किसके बराबर होता है?",
+          "options": [
+            "1000 किलोबाइट (KB)",
+            "1024 मेगाबाइट (MB)",
+            "1024 गीगाबाइट (GB)",
+            "1024 पेटाबाइट (PB)"
+          ],
+          "answer": 2,
+          "explanation": "1 TB = 1024 GB।",
+          "question_en": "1 Terabyte (TB) is equal to:",
+          "options_en": [
+            "1000 Kilobytes (KB)",
+            "1024 Megabytes (MB)",
+            "1024 Gigabytes (GB)",
+            "1024 Petabytes (PB)"
+          ],
+          "explanation_en": "1 TB = 1024 GB."
+        },
+        {
+          "id": "c4",
+          "topic": "Operating System",
+          "difficulty": "Difficult",
+          "question": "जब किसी कंप्यूटर को चालू (Power On) किया जाता है, तो BIOS द्वारा हार्डवेयर घटकों की जाँच करने की प्रक्रिया को क्या कहा जाता है?",
+          "options": [
+            "Spooling",
+            "Defragmentation",
+            "Paging",
+            "POST (Power-On Self-Test)"
+          ],
+          "answer": 3,
+          "explanation": "बूटिंग के दौरान BIOS सबसे पहले POST (Power-On Self-Test) चलाकर RAM, कीबोर्ड आदि की जाँच करता है।",
+          "question_en": "When a computer is powered on, what is the process called in which the BIOS checks hardware components?",
+          "options_en": [
+            "Spooling",
+            "Defragmentation",
+            "Paging",
+            "POST (Power-On Self-Test)"
+          ],
+          "explanation_en": "During booting, BIOS runs POST to verify RAM, keyboard, and hardware."
+        },
+        {
+          "id": "c5",
+          "topic": "Networking",
+          "difficulty": "Moderate",
+          "question": "OSI मॉडल की किस परत (Layer) पर 'IP एड्रेस' और 'राउटिंग' (Routing) का कार्य होता है?",
+          "options": [
+            "डेटा लिंक लेयर (Data Link Layer)",
+            "ट्रांसपोर्ट लेयर (Transport Layer)",
+            "नेटवर्क लेयर (Network Layer)",
+            "फिजिकल लेयर (Physical Layer)"
+          ],
+          "answer": 2,
+          "explanation": "OSI मॉडल की तीसरी परत Network Layer है, जहाँ IP एड्रेसिंग और पैकेट राउटिंग होती है।",
+          "question_en": "On which layer of the OSI model do IP addressing and routing take place?",
+          "options_en": [
+            "Data Link Layer",
+            "Transport Layer",
+            "Network Layer",
+            "Physical Layer"
+          ],
+          "explanation_en": "Layer 3 (Network Layer) handles IP addressing and packet routing."
+        },
+        {
+          "id": "c6",
+          "topic": "Networking",
+          "difficulty": "Moderate",
+          "question": "निम्नलिखित में से कौन-सा प्रोटोकॉल ई-मेल भेजने (Sending Email) के लिए उपयोग किया जाता है?",
+          "options": [
+            "SMTP",
+            "SNMP",
+            "IMAP",
+            "POP3"
+          ],
+          "answer": 0,
+          "explanation": "SMTP (Simple Mail Transfer Protocol) ई-मेल भेजने के लिए प्रयुक्त होता है, जबकि POP3 और IMAP ई-मेल प्राप्त करने के लिए।",
+          "question_en": "Which protocol is used for sending emails?",
+          "options_en": [
+            "SMTP",
+            "SNMP",
+            "IMAP",
+            "POP3"
+          ],
+          "explanation_en": "SMTP (Simple Mail Transfer Protocol) sends emails, while POP3 and IMAP retrieve them."
+        },
+        {
+          "id": "c7",
+          "topic": "Internet & Ports",
+          "difficulty": "Difficult",
+          "question": "HTTPS (सुरक्षित वेब ब्राउज़िंग) डिफ़ॉल्ट रूप से किस पोर्ट नंबर का उपयोग करता है?",
+          "options": [
+            "443",
+            "25",
+            "80",
+            "21"
+          ],
+          "answer": 0,
+          "explanation": "HTTP पोर्ट 80 का, HTTPS पोर्ट 443 का, FTP पोर्ट 20/21 का और SMTP पोर्ट 25 का उपयोग करता है।",
+          "question_en": "Which default port number does HTTPS use?",
+          "options_en": [
+            "443",
+            "25",
+            "80",
+            "21"
+          ],
+          "explanation_en": "HTTP uses port 80, HTTPS uses 443, FTP uses 20/21, and SMTP uses 25."
+        },
+        {
+          "id": "c8",
+          "topic": "Internet & Web",
+          "difficulty": "Moderate",
+          "question": "डोमेन नाम (जैसे ssc.gov.in) को उसके संगत IP एड्रेस में बदलने का कार्य कौन करता है?",
+          "options": [
+            "DHCP",
+            "ARP",
+            "NAT",
+            "DNS (Domain Name System)"
+          ],
+          "answer": 3,
+          "explanation": "DNS मानव-पठनीय डोमेन नामों को IP एड्रेस में अनुवादित करता है।",
+          "question_en": "What translates human-readable domain names (like ssc.gov.in) into IP addresses?",
+          "options_en": [
+            "DHCP",
+            "ARP",
+            "NAT",
+            "DNS (Domain Name System)"
+          ],
+          "explanation_en": "DNS resolves domain names into IP addresses."
+        },
+        {
+          "id": "c9",
+          "topic": "Cyber Security",
+          "difficulty": "Moderate",
+          "question": "वह कौन-सा साइबर हमला है जिसमें हमलावर वैध संस्था (जैसे बैंक) का रूप धारण कर ई-मेल या नकली वेबसाइट के माध्यम से पासवर्ड और OTP चुराता है?",
+          "options": [
+            "फ़ायरवॉल (Firewall)",
+            "बैकअप (Backup)",
+            "फ़िशिंग (Phishing)",
+            "एन्क्रिप्शन (Encryption)"
+          ],
+          "answer": 2,
+          "explanation": "Phishing सोशल इंजीनियरिंग हमला है जिसमें धोखे से संवेदनशील जानकारी चुराई जाती है।",
+          "question_en": "Which cyberattack involves impersonating a legitimate institution (like a bank) via fake emails or websites to steal passwords and OTPs?",
+          "options_en": [
+            "Firewall",
+            "Backup",
+            "Phishing",
+            "Encryption"
+          ],
+          "explanation_en": "Phishing is a social engineering attack to steal sensitive credentials."
+        },
+        {
+          "id": "c10",
+          "topic": "Cyber Security",
+          "difficulty": "Difficult",
+          "question": "वह मैलवेयर जो वैध और उपयोगी सॉफ्टवेयर के रूप में छिपकर उपयोगकर्ता को धोखा देता है और सिस्टम में प्रवेश करता है, क्या कहलाता है?",
+          "options": [
+            "वॉर्म (Worm)",
+            "कुकी (Cookie)",
+            "ट्रोजन हॉर्स (Trojan Horse)",
+            "एडवेयर (Adware)"
+          ],
+          "answer": 2,
+          "explanation": "Trojan Horse स्वयं को वैध प्रोग्राम के रूप में प्रस्तुत करता है।",
+          "question_en": "Malware that disguises itself as legitimate, useful software to trick users into installing it is called:",
+          "options_en": [
+            "Worm",
+            "Cookie",
+            "Trojan Horse",
+            "Adware"
+          ],
+          "explanation_en": "A Trojan Horse masquerades as legitimate software."
+        },
+        {
+          "id": "c11",
+          "topic": "MS Word",
+          "difficulty": "Moderate",
+          "question": "MS Word में किसी चयनित टेक्स्ट (Selected Text) को 'Center Align' करने की शॉर्टकट कुंजी क्या है?",
+          "options": [
+            "Ctrl + J",
+            "Ctrl + R",
+            "Ctrl + C",
+            "Ctrl + E"
+          ],
+          "answer": 3,
+          "explanation": "Ctrl + E = Center, Ctrl + L = Left, Ctrl + R = Right, Ctrl + J = Justify।",
+          "question_en": "What is the shortcut key to 'Center Align' selected text in MS Word?",
+          "options_en": [
+            "Ctrl + J",
+            "Ctrl + R",
+            "Ctrl + C",
+            "Ctrl + E"
+          ],
+          "explanation_en": "Ctrl + E = Center, Ctrl + L = Left, Ctrl + R = Right, Ctrl + J = Justify."
+        },
+        {
+          "id": "c12",
+          "topic": "MS Word",
+          "difficulty": "Moderate",
+          "question": "MS Word में 'Hyperlink' जोड़ने के लिए किस शॉर्टकट कुंजी का उपयोग किया जाता है?",
+          "options": [
+            "Ctrl + L",
+            "Ctrl + H",
+            "Ctrl + K",
+            "Ctrl + M"
+          ],
+          "answer": 2,
+          "explanation": "Ctrl + K का उपयोग Hyperlink डालने के लिए किया जाता है (Ctrl + H Replace के लिए)।",
+          "question_en": "Which shortcut key is used to insert a 'Hyperlink' in MS Word?",
+          "options_en": [
+            "Ctrl + L",
+            "Ctrl + H",
+            "Ctrl + K",
+            "Ctrl + M"
+          ],
+          "explanation_en": "Ctrl + K inserts a hyperlink (Ctrl + H opens Replace)."
+        },
+        {
+          "id": "c13",
+          "topic": "MS Excel",
+          "difficulty": "Moderate",
+          "question": "MS Excel में सभी फ़ॉर्मूले (Formulas) किस चिह्न से शुरू होते हैं?",
+          "options": [
+            "#",
+            "@",
+            "=",
+            "$"
+          ],
+          "answer": 2,
+          "explanation": "MS Excel में प्रत्येक फ़ॉर्मूला बराबर (=) के चिह्न से प्रारंभ होता है।",
+          "question_en": "All formulas in MS Excel begin with which symbol?",
+          "options_en": [
+            "#",
+            "@",
+            "=",
+            "$"
+          ],
+          "explanation_en": "Every Excel formula starts with an equals (=) sign."
+        },
+        {
+          "id": "c14",
+          "topic": "MS Excel",
+          "difficulty": "Difficult",
+          "question": "MS Excel में यदि सेल A1 से A5 तक मान क्रमशः 10, 20, 'ABC', 30, 40 हैं, तो फ़ॉर्मूला `=COUNT(A1:A5)` का परिणाम क्या होगा?",
+          "options": [
+            "5",
+            "#VALUE!",
+            "4",
+            "3"
+          ],
+          "answer": 2,
+          "explanation": "COUNT() फ़ंक्शन केवल संख्यात्मक (Numeric) मानों वाले सेलों की गिनती करता है। यहाँ 4 संख्याएँ हैं।",
+          "question_en": "In MS Excel, if cells A1 to A5 contain 10, 20, 'ABC', 30, 40 respectively, what will `=COUNT(A1:A5)` return?",
+          "options_en": [
+            "5",
+            "#VALUE!",
+            "4",
+            "3"
+          ],
+          "explanation_en": "COUNT() counts only numeric cells. There are 4 numbers."
+        },
+        {
+          "id": "c15",
+          "topic": "MS Excel",
+          "difficulty": "Difficult",
+          "question": "MS Excel में किसी सेल संदर्भ (Cell Reference) को 'Absolute Reference' बनाने के लिए किस प्रतीक का प्रयोग किया जाता है (जैसे $A$1)?",
+          "options": [
+            "!",
+            "%",
+            "&",
+            "$"
+          ],
+          "answer": 3,
+          "explanation": "डॉलर चिह्न ($) पंक्ति और स्तंभ को लॉक कर Absolute Reference बनाता है।",
+          "question_en": "Which symbol is used in MS Excel to create an 'Absolute Reference' (e.g., $A$1)?",
+          "options_en": [
+            "!",
+            "%",
+            "&",
+            "$"
+          ],
+          "explanation_en": "The dollar ($) symbol locks row and column references."
+        },
+        {
+          "id": "c16",
+          "topic": "MS PowerPoint",
+          "difficulty": "Moderate",
+          "question": "MS PowerPoint में वर्तमान स्लाइड (Current Slide) से स्लाइड शो शुरू करने की शॉर्टकट कुंजी क्या है?",
+          "options": [
+            "F5",
+            "Ctrl + F5",
+            "Alt + F5",
+            "Shift + F5"
+          ],
+          "answer": 3,
+          "explanation": "F5 पहली स्लाइड से और Shift + F5 वर्तमान स्लाइड से स्लाइड शो शुरू करता है।",
+          "question_en": "What is the shortcut key to start a slideshow from the current slide in MS PowerPoint?",
+          "options_en": [
+            "F5",
+            "Ctrl + F5",
+            "Alt + F5",
+            "Shift + F5"
+          ],
+          "explanation_en": "F5 starts from the beginning; Shift + F5 starts from the current slide."
+        },
+        {
+          "id": "c17",
+          "topic": "Software & Translators",
+          "difficulty": "Moderate",
+          "question": "वह कौन-सा अनुवादक (Translator) प्रोग्राम है जो उच्च-स्तरीय भाषा (High-Level Language) के पूरे सोर्स कोड को एक साथ मशीनी भाषा में बदलता है?",
+          "options": [
+            "लिंकर (Linker)",
+            "इंटरप्रेटर (Interpreter)",
+            "असेंबलर (Assembler)",
+            "कंपाइलर (Compiler)"
+          ],
+          "answer": 3,
+          "explanation": "Compiler पूरे प्रोग्राम को एक साथ अनुवादित करता है, जबकि Interpreter लाइन-दर-लाइन।",
+          "question_en": "Which translator program converts the entire High-Level Language source code into machine code at once?",
+          "options_en": [
+            "Linker",
+            "Interpreter",
+            "Assembler",
+            "Compiler"
+          ],
+          "explanation_en": "A Compiler translates the entire program at once, whereas an Interpreter translates line by line."
+        },
+        {
+          "id": "c18",
+          "topic": "Number System (Computer)",
+          "difficulty": "Difficult",
+          "question": "दशमलव संख्या (25)₁₀ का बाइनरी (Binary) समतुल्य क्या होगा?",
+          "options": [
+            "(10011)₂",
+            "(10101)₂",
+            "(11010)₂",
+            "(11001)₂"
+          ],
+          "answer": 3,
+          "explanation": "16 + 8 + 0 + 0 + 1 = 25 ⇒ (11001)₂।",
+          "question_en": "What is the binary equivalent of the decimal number (25)₁₀?",
+          "options_en": [
+            "(10011)₂",
+            "(10101)₂",
+            "(11010)₂",
+            "(11001)₂"
+          ],
+          "explanation_en": "16 + 8 + 0 + 0 + 1 = 25 ⇒ (11001)₂."
+        },
+        {
+          "id": "c19",
+          "topic": "Input / Output Devices",
+          "difficulty": "Easy",
+          "question": "बैंकों में चेक (Cheque) के नीचे छपे विशेष चुंबकीय स्याही वाले अक्षरों को पढ़ने के लिए किस इनपुट डिवाइस का उपयोग किया जाता है?",
+          "options": [
+            "BCR",
+            "MICR",
+            "OCR",
+            "OMR"
+          ],
+          "answer": 1,
+          "explanation": "MICR (Magnetic Ink Character Recognition) का उपयोग बैंकिंग चेक प्रोसेसिंग में होता है।",
+          "question_en": "Which input device is used in banks to read special magnetic-ink characters printed at the bottom of cheques?",
+          "options_en": [
+            "BCR",
+            "MICR",
+            "OCR",
+            "OMR"
+          ],
+          "explanation_en": "MICR (Magnetic Ink Character Recognition) is used for cheque processing."
+        },
+        {
+          "id": "c20",
+          "topic": "Networking Topologies",
+          "difficulty": "Moderate",
+          "question": "किस नेटवर्क टोपोलॉजी में सभी कंप्यूटर एक केंद्रीय उपकरण (Hub या Switch) से जुड़े होते हैं?",
+          "options": [
+            "स्टार टोपोलॉजी (Star Topology)",
+            "रिंग टोपोलॉजी (Ring Topology)",
+            "मेश टोपोलॉजी (Mesh Topology)",
+            "बस टोपोलॉजी (Bus Topology)"
+          ],
+          "answer": 0,
+          "explanation": "Star Topology में सभी नोड्स एक केंद्रीय Hub/Switch से जुड़े होते हैं।",
+          "question_en": "In which network topology are all computers connected to a central device (Hub or Switch)?",
+          "options_en": [
+            "Star Topology",
+            "Ring Topology",
+            "Mesh Topology",
+            "Bus Topology"
+          ],
+          "explanation_en": "In Star Topology, all nodes connect to a central Hub/Switch."
+        }
+      ]
+    }
+  ]
+}

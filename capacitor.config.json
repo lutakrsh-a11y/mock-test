@@ -1,0 +1,10 @@
+{
+  "appId": "com.avadesh.mocktest",
+  "appName": "Avadesh Mock Test",
+  "webDir": ".",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#0b3b75"
+  }
+}
